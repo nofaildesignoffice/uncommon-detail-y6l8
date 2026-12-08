@@ -1622,6 +1622,50 @@ section.kp2 .kp2-title,section.kp2 .kp2-en{padding-left:0!important;padding-righ
 section.kp2 .kp2-list{padding-left:0!important}
 /* 12-07 후기 상단 글자 20px 아래로 */
 .rv-top{padding-bottom:6px!important}
+
+/* kp2 이미지·라벨 세로 균형: 아래로 이동 */
+.kp2-img{top:26px!important}
+
+/* worry 이미지 원형 */
+.wc .wp-img{aspect-ratio:1/1!important;border-radius:50%!important;overflow:hidden!important}
+
+/* worry 원형 크기 45%로 (80% -> 36%) */
+.wc .wp-img{width:36%!important}
+
+/* worry 말풍선을 원형 이미지 쪽으로 이동 (꼬리가 원 안쪽을 가리키게) */
+.wc .wp .wp-txt{margin:-46px 0 0 16%!important}
+.wc .wp.r .wp-txt{margin:-46px 0 0 10%!important}
+
+/* why-sec 리드와 첫 비교 카드 사이 여백 축소 (175px -> 약 60px) */
+section.why-sec + section.cause-sec{padding-top:20px!important}
+section.why-sec + section.cause-sec .cz-card:first-child{margin-top:0!important}
+
+/* worry 섹션 위아래 여백 1.5배 (60 -> 90), 위아래 동일 */
+section.worry.wc{padding-top:90px!important;padding-bottom:90px!important}
+
+/* [비교표 cmp2-sec] 2026-12-07 */
+section.cmp2-sec{background:#fff;padding:90px 15px 80px;text-align:center}
+.cmp2-eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;color:#0ABAB5}
+.cmp2-title{margin-top:12px;font-size:28px;line-height:1.35;font-weight:400;letter-spacing:-.03em;color:#212121}
+.cmp2-title strong{font-weight:800}
+.cmp2-lead{margin-top:12px;font-size:15px;color:#757575}
+.cmp2-wrap{margin-top:30px}
+table.cmp2{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:12px;line-height:1.4;color:#555}
+table.cmp2 thead th{padding:0 2px 10px;font-size:11.5px;font-weight:700;color:#757575;vertical-align:bottom}
+table.cmp2 thead th img{display:block;width:100%;max-width:58px;height:46px;object-fit:contain;margin:0 auto 6px}
+table.cmp2 thead th:first-child{width:46px}
+table.cmp2 tbody th{font-size:12px;font-weight:800;color:#212121;text-align:left;padding-left:2px}
+table.cmp2 tbody th,table.cmp2 tbody td{padding:13px 3px;border-top:1px solid #ECEAE4;word-break:keep-all}
+table.cmp2 .us{background:#E8F8F7;color:#0A8F8B;font-weight:800}
+table.cmp2 thead th.us{color:#0ABAB5;border-radius:14px 14px 0 0;padding-top:10px}
+table.cmp2 thead th.us img{object-fit:cover;border-radius:8px}
+table.cmp2 tbody tr:last-child td.us{border-radius:0 0 14px 14px}
+.cmp2-note{margin-top:16px;text-align:left}
+section.cmp2-sec{padding-left:20px!important;padding-right:20px!important}
+.u1-made-img{width:calc(100% + 30px)!important;max-width:none!important;margin-left:-15px!important;margin-right:-15px!important;border-radius:0!important}
+/* made 이미지 상단 그라디언트 연결 */
+.u1-made-img{position:relative;z-index:0;margin-top:-30px!important;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.35) 18%,#000 42%);mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.35) 18%,#000 42%)}
+.u1-made-big,.u1-made-lead,.u1-made-line{position:relative;z-index:1}
 </style>
 </head>
 <body>
@@ -1701,7 +1745,7 @@ section.kp2 .kp2-list{padding-left:0!important}
 <section class="reviews reviews-b">
   <div class="rv-top-b">
     <p class="rv-eyebrow rv-up">OUR CLIENTS</p>
-    <h2 class="rv-title rv-up">경찰청·법무부부터 대학, 협회, 기업까지<br><strong>50여 곳</strong>이 언커먼 수건을 골랐습니다.</h2>
+    <h2 class="rv-title rv-up">경찰청·법무부부터<br>대학, 협회, 기업까지 <strong>50여 곳</strong>이<br>언커먼 타올을 골랐습니다.</h2>
   </div>
   <div class="cl-marquee rv-up" aria-label="언커먼 수건 납품처 로고 41곳">
     <div class="cl-row" data-dir="right"><ul class="cl-track"><li><img src="img/clients/uncommontowel-client-logo-01.webp" alt="경찰청 로고" width="161" height="46" loading="lazy" decoding="async" draggable="false"></li><li><img src="img/clients/uncommontowel-client-logo-05.webp" alt="롯데케미칼 로고" width="255" height="40" loading="lazy" decoding="async" draggable="false"></li><li><img src="img/clients/uncommontowel-client-logo-09.webp" alt="한국건설엔지니어링협회 로고" width="299" height="57" loading="lazy" decoding="async" draggable="false"></li><li><img src="img/clients/uncommontowel-client-logo-13.webp" alt="한국엘피가스판매협회 로고" width="296" height="54" loading="lazy" decoding="async" draggable="false"></li><li><img src="img/clients/uncommontowel-client-logo-17.webp" alt="경상국립대학교 로고" width="220" height="52" loading="lazy" decoding="async" draggable="false"></li><li><img src="img/clients/uncommontowel-client-logo-21.webp" alt="백석대학교 로고" width="244" height="47" loading="lazy" decoding="async" draggable="false"></li><li><img src="img/clients/uncommontowel-client-logo-25.webp" alt="평택대학교 로고" width="440" height="115" loading="lazy" decoding="async" draggable="false"></li><li><img src="img/clients/uncommontowel-client-logo-29.webp" alt="동명대학교 로고" width="162" height="50" loading="lazy" decoding="async" draggable="false"></li><li><img src="img/clients/uncommontowel-client-logo-33.webp" alt="한라대학교 로고" width="240" height="240" loading="lazy" decoding="async" draggable="false"></li><li><img src="img/clients/uncommontowel-client-logo-37.webp" alt="부천대학교 로고" width="189" height="46" loading="lazy" decoding="async" draggable="false"></li><li><img src="img/clients/uncommontowel-client-logo-41.webp" alt="대전과학기술대학교 로고" width="86" height="32" loading="lazy" decoding="async" draggable="false"></li><li aria-hidden="true"><img src="img/clients/uncommontowel-client-logo-01.webp" alt="" width="161" height="46" loading="lazy" decoding="async" draggable="false"></li><li aria-hidden="true"><img src="img/clients/uncommontowel-client-logo-05.webp" alt="" width="255" height="40" loading="lazy" decoding="async" draggable="false"></li><li aria-hidden="true"><img src="img/clients/uncommontowel-client-logo-09.webp" alt="" width="299" height="57" loading="lazy" decoding="async" draggable="false"></li><li aria-hidden="true"><img src="img/clients/uncommontowel-client-logo-13.webp" alt="" width="296" height="54" loading="lazy" decoding="async" draggable="false"></li><li aria-hidden="true"><img src="img/clients/uncommontowel-client-logo-17.webp" alt="" width="220" height="52" loading="lazy" decoding="async" draggable="false"></li><li aria-hidden="true"><img src="img/clients/uncommontowel-client-logo-21.webp" alt="" width="244" height="47" loading="lazy" decoding="async" draggable="false"></li><li aria-hidden="true"><img src="img/clients/uncommontowel-client-logo-25.webp" alt="" width="440" height="115" loading="lazy" decoding="async" draggable="false"></li><li aria-hidden="true"><img src="img/clients/uncommontowel-client-logo-29.webp" alt="" width="162" height="50" loading="lazy" decoding="async" draggable="false"></li><li aria-hidden="true"><img src="img/clients/uncommontowel-client-logo-33.webp" alt="" width="240" height="240" loading="lazy" decoding="async" draggable="false"></li><li aria-hidden="true"><img src="img/clients/uncommontowel-client-logo-37.webp" alt="" width="189" height="46" loading="lazy" decoding="async" draggable="false"></li><li aria-hidden="true"><img src="img/clients/uncommontowel-client-logo-41.webp" alt="" width="86" height="32" loading="lazy" decoding="async" draggable="false"></li></ul></div>
@@ -1782,22 +1826,45 @@ section.kp2 .kp2-list{padding-left:0!important}
   </div>
 </section>
 
-<!-- [12] 젖은 수건의 영향 -->
-<section class="low-sec lw-voc">
-  <h2 class="lw-head">
-    <span class="lw-h1 rv-up">이 수건, 저 수건<br><b>바꿔 봐도</b> 그대로예요.</span>
-    <i class="lw-line rv-up"></i>
-    <span class="lw-h2 rv-up"><small>실제 고객들이 남긴</small><b>수건 고민</b></span>
-  </h2>
-  <p class="vc-lead rv-up">“저도 타올 살때마다 진짜 짜증나요.”</p>
-  <ol class="vc-list">
-    <li class="vc-item rv-up"><span class="vc-tag">먼지</span><p>“빨아도 빨아도 먼지…”</p><p>“되려 원단먼지같은게 몸에 뭍어나니..ㅜㅜ”</p></li>
-    <li class="vc-item rv-up"><span class="vc-tag">쉰내</span><p>“얼굴 닦으면 얼굴에서 쉰내가 나요”</p><p>“젖으면 다시 냄새나더라구요.”</p></li>
-    <li class="vc-item rv-up"><span class="vc-tag">거친 촉감</span><p>“얼굴닦다가 스크래치날뻔 했네요..”</p></li>
-    <li class="vc-item rv-up"><span class="vc-tag">안 마름</span><p>“장마철에 안말라 겨울에 또 안 말라”</p></li>
-  </ol>
-  <p class="note lw-note">※ 온라인 커뮤니티(82쿡) 공개 게시글·댓글의 일부를 맞춤법 그대로 옮겼습니다. 언커먼 타올 사용 후기가 아니며, 다른 수건을 쓰며 겪은 불편입니다.</p>
+<!-- [14] 그래서 만들었습니다 -->
+<section class="made-sec">
+  <div class="u1-made">
+    <span class="u1-made-lead rv-up">그래서, 이 다섯 가지 고민을 하나씩 짚어<br>한 장을 만들었습니다</span>
+    <i class="lw-line u1-made-line rv-up"></i>
+    <span class="sg-big u1-made-big rv-up"><img class="u1-made-logo" src="img/logo_dark.svg" alt="UNCOMMON TOWEL 언커먼 타올">밤부 비스코스 페이스타월</span>
+    <img class="sg-img u1-made-img rv-up" src="img/made.jpg" alt="벤치에 쌓인 언커먼 타올" loading="lazy">
+  </div>
 </section>
+
+<!-- [비교표] 2026-12-07 -->
+<section class="cmp2-sec">
+  <p class="cmp2-eyebrow rv-up">COMPARE</p>
+  <h2 class="cmp2-title rv-up">얇지도, 무겁지도 않은 한 장<br><strong>언커먼 타올이어야 하는 이유</strong></h2>
+  <p class="cmp2-lead rv-up">자주 쓰는 수건들과 나란히 비교해 보세요.</p>
+  <div class="cmp2-wrap rv-up">
+    <table class="cmp2">
+      <thead><tr>
+        <th></th>
+        <th><img src="img/nk1.png" alt="" loading="lazy">얇은 면</th>
+        <th><img src="img/nk2.png" alt="" loading="lazy">두꺼운 호텔</th>
+        <th><img src="img/nk3.png" alt="" loading="lazy">극세사</th>
+        <th class="us"><img src="img/made.jpg" alt="" loading="lazy">언커먼 타올</th>
+      </tr></thead>
+      <tbody>
+        <tr><th>소재</th><td>면</td><td>면</td><td>합성섬유</td><td class="us">밤부 비스코스 100%</td></tr>
+        <tr><th>두께</th><td>얇고 가벼움</td><td>두껍고 무거움</td><td>얇고 가벼움</td><td class="us">도톰한 220g</td></tr>
+        <tr><th>물기</th><td>금방 젖음</td><td>넉넉히 닦임</td><td>잘 닦임</td><td class="us">도톰한 루프가 머금음</td></tr>
+        <tr><th>건조</th><td>빨리 마름</td><td>오래 걸림</td><td>빨리 마름</td><td class="us">220g인데 146분*</td></tr>
+        <tr><th>촉감</th><td>빨수록 뻣뻣해지기 쉬움</td><td>묵직함</td><td>피부에 걸리는 느낌</td><td class="us">부드럽게 닿는 밤부 원사</td></tr>
+        <tr><th>먼지</th><td>털 날림 고민</td><td>털 날림 고민</td><td>정전기로 먼지가 붙음</td><td class="us">실을 적셔 짠 루프</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note cmp2-note">※ 일반 수건 항목은 고객들이 자주 말하는 고민과 일반적인 특성을 정리한 것으로, 제품마다 다를 수 있습니다.<br>* 건조 시간은 시험 시료 기준이며, 사용 환경에 따라 다릅니다.</p>
+</section>
+
+<!-- [12] 젖은 수건의 영향 -->
+
 
 <!-- [13] 도톰하고 보송해지면 -->
 <section class="up1-sec">
@@ -1830,43 +1897,6 @@ section.kp2 .kp2-list{padding-left:0!important}
     <div class="u1-card rv-up"><span class="u1-ic"><img src="img/u1_6.jpg" alt="벤치에 쌓아 둔 수건" loading="lazy"></span><h3>얼굴 수건을 따로 두게 돼요</h3><p class="u1-v">40×80cm 페이스타월</p><p class="u1-d">몸 닦는 큰 수건과 나눠, 얼굴에 닿는 한 장을 따로 쓰기 좋은 크기예요.</p></div>
   </div>
   <p class="note" style="text-align:center">* 시험 수치는 FITI시험연구원 시험 시료 기준이며, 사용 환경에 따라 다를 수 있습니다.</p>
-</section>
-
-<!-- [14] 그래서 만들었습니다 -->
-<section class="made-sec">
-  <div class="u1-made">
-    <span class="u1-made-lead rv-up">그래서, 먼지 없이 도톰하고 보송한 한 장을 위해<br>만들었습니다</span>
-    <i class="lw-line u1-made-line rv-up"></i>
-    <span class="sg-big u1-made-big rv-up"><img class="u1-made-logo" src="img/logo_dark.svg" alt="UNCOMMON TOWEL 언커먼 타올">밤부 비스코스 페이스타월</span>
-    <img class="sg-img u1-made-img rv-up" src="img/made.jpg" alt="벤치에 쌓인 언커먼 타올" loading="lazy">
-  </div>
-</section>
-
-<!-- [15] 왜 언커먼인가 -->
-<section class="why-sec">
-  <div class="why-top" role="img" aria-label="욕조에 걸어 둔 언커먼 타올">
-  <h2 class="section-title cmp-title rv-up">왜 다른 수건이 아닌<br><strong>언커먼 타올이어야 하나?</strong></h2>
-  <p class="why-lead rv-up">얼굴을 닦는 수건은 많지만!</p>
-  </div>
-</section>
-
-<!-- [16] 다른 수건들 -->
-<section class="cause-sec">
-  <div class="cz-card rv-up">
-    <div class="cz-head"><h3>얇은 면 수건은</h3><span class="cz-nk"><img src="img/nk1.png" alt="얇은 면 수건" loading="lazy"></span></div>
-    <div class="cz-row"><div class="cz-txt"><svg class="zi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 8c6 9 12 15 12 22a12 12 0 0 1-24 0c0-7 6-13 12-22z"/><path class="zi-down" d="M24 22v10m-3-3 3 3 3-3"/></svg><b>금방 축축해져요</b><p class="cz-q">한 번 닦으면 수건 전체가 젖어, 남은 물기가 얼굴에서 겉돌아요.</p></div></div>
-    <div class="cz-row"><div class="cz-txt"><svg class="zi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="16" width="32" height="18" rx="2"/><path class="zi-wave" d="M8 25l4-3 4 3 4-3 4 3 4-3 4 3 4-3 4 3"/></svg><b>빨수록 뻣뻣해져요</b><p class="cz-q">얇은 루프는 세탁을 반복하면 금방 거칠어지기 쉬워요.</p></div></div>
-  </div>
-  <div class="cz-card cz-r rv-up">
-    <div class="cz-head"><h3>두꺼운 호텔 수건은</h3><span class="cz-nk"><img src="img/nk2.png" alt="두꺼운 호텔 수건" loading="lazy"></span></div>
-    <div class="cz-row"><div class="cz-txt"><svg class="zi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="25" r="14"/><path d="M24 25V16"/><path class="zi-spin" d="M24 25l7 4"/><path d="M20 7h8"/></svg><b>잘 안 말라요</b><p class="cz-q">도톰한 만큼 물을 오래 머금어, 걸어 두어도 반나절이 지나도록 눅눅해요.</p></div></div>
-    <div class="cz-row"><div class="cz-txt"><svg class="zi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="zi-steam" stroke-width="1.1"><path d="M18 20c-1.6-2.2 1.6-3.6 0-6"/><path d="M24 19c-1.6-2.2 1.6-3.6 0-6"/><path d="M30 20c-1.6-2.2 1.6-3.6 0-6"/></g><rect x="10" y="26" width="28" height="12" rx="2"/><path d="M10 32h28" opacity=".5"/></svg><b>쉰내가 나기 쉬워요</b><p class="cz-q">오래 젖어 있는 수건은 세균이 늘기 쉬워 꿉꿉한 냄새로 이어져요.</p></div></div>
-  </div>
-  <div class="cz-card rv-up">
-    <div class="cz-head"><h3>극세사 수건은</h3><span class="cz-nk"><img src="img/nk3.png" alt="극세사 수건" loading="lazy"></span></div>
-    <div class="cz-row"><div class="cz-txt"><svg class="zi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="zi-bolt" d="M26 8 14 27h9l-2 13 12-19h-9z"/></svg><b>먼지가 잘 달라붙어요</b><p class="cz-q">합성섬유라 정전기가 생기기 쉽고, 먼지와 머리카락이 잘 붙어요.</p></div></div>
-    <div class="cz-row"><div class="cz-txt"><svg class="zi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="22" r="11"/><path d="M20 20h.01M28 20h.01" stroke-width="3"/><path class="zi-zz" d="M14 38h20"/></svg><b>피부에 걸리는 느낌</b><p class="cz-q">가는 섬유가 피부에 착 감겨, 세안 직후 부담스럽다는 분도 있어요.</p></div></div>
-  </div>
 </section>
 
 <!-- [17] 심지어 + 막대그래프 -->
