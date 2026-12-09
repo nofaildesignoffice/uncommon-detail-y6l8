@@ -1666,6 +1666,87 @@ section.cmp2-sec{padding-left:20px!important;padding-right:20px!important}
 /* made 이미지 상단 그라디언트 연결 */
 .u1-made-img{position:relative;z-index:0;margin-top:-30px!important;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.35) 18%,#000 42%);mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.35) 18%,#000 42%)}
 .u1-made-big,.u1-made-lead,.u1-made-line{position:relative;z-index:1}
+section.made-sec{padding-bottom:0!important}
+/* [무게 게이지 별도 섹션] */
+section.thermo-sec{background:#fff;padding:40px 15px 80px}
+section.thermo-sec .u1-thermo{margin-top:0!important}
+/* [up1 카드 → 흡수력/건조력 섹션식 배치: 제목·본문 좌측, 직사각형 박스 아래] 2026-12-08 */
+.up1-sec .u1-card{align-items:flex-start!important;text-align:left!important;margin-bottom:90px!important}
+.up1-sec .u1-card:last-child{margin-bottom:30px!important}
+.up1-sec .u1-card h3{order:2!important;text-align:left!important}
+.up1-sec .u1-v{order:3!important;text-align:left!important}
+.up1-sec .u1-d{order:4!important;align-self:stretch!important;margin-top:20px!important;text-align:left!important;font-size:15px!important;color:#757575!important}
+.up1-sec .u1-ic{order:5!important;margin-top:22px!important;align-self:stretch!important}
+.up1-sec .u1-card h3{font-size:34px!important;font-weight:800!important;line-height:1.35!important;letter-spacing:-.03em!important;color:#212121!important;margin-top:20px!important}
+.up1-sec .u1-v{font-size:15px!important;margin-top:8px!important}
+.up1-sec .u1-d{font-size:15px!important;font-weight:400!important;line-height:1.6!important;letter-spacing:0!important;color:#757575!important}
+.up1-sec .u1-d{letter-spacing:-.16px!important}
+.up1-sec .u1-card h3{font-weight:400!important}.up1-sec .u1-card h3 strong{font-weight:800}
+.sec-no{margin:0;font-size:90px!important;font-weight:800;line-height:1;letter-spacing:-.04em;color:#0ABAB5;text-align:left}
+.sec-no{font-weight:300!important;color:#999!important}
+/* [특징 카드 → 개별 섹션 feat-sec 03~08] 2026-12-08 */
+section.feat-sec{position:relative;background:#fff;padding:180px 15px 56px;text-align:left;color:#212121}
+section.feat-sec .rs-title,section.feat-sec .rs-title strong{color:#212121!important}
+section.feat-sec .rs-meta{color:#757575!important}
+section.feat-sec .feat-img{margin-top:22px;aspect-ratio:426/240;overflow:hidden;background:#F7F6F3}
+section.feat-sec .feat-img img{width:100%;height:100%;object-fit:cover;display:block}
+section.feat-sec .note{color:#757575!important}
+section.result-sec,section.flow-sec,section.feat-sec{padding-top:56px!important;padding-bottom:56px!important}
+/* [03 잔털 공정 2단계] */
+.dust-steps{list-style:none;margin:22px 0 0;padding:0;counter-reset:ds;text-align:left}
+.dust-steps li{counter-increment:ds;position:relative;padding:16px 0 16px 44px;border-top:1px solid #ECEAE4}
+.dust-steps li:last-child{border-bottom:1px solid #ECEAE4}
+.dust-steps li::before{content:counter(ds);position:absolute;left:0;top:16px;width:28px;height:28px;border-radius:50%;background:#E8F8F7;color:#0A8F8B;font-size:14px;font-weight:800;line-height:28px;text-align:center}
+.dust-steps b{display:block;font-size:16px;font-weight:800;color:#212121;line-height:1.5}
+.dust-steps span{display:block;margin-top:4px;font-size:14px;line-height:1.6;color:#757575}
+/* [03 공정 2칸 박스] */
+.dust-pair{margin-top:30px}
+.dust-pair figure{aspect-ratio:auto!important;overflow:visible!important;background:none!important}
+.dust-pair .dp-d{margin:12px 0 0;padding:0 10px 0 2px;font-size:13.5px;line-height:1.6;color:#757575;text-align:left}
+
+/* 비교표 배경 = 7가지 디테일 섹션과 동일 연회색 2026-12-08 */
+section.cmp2-sec{background:#F7F6F3!important}
+
+/* 7가지 디테일 배경 흰색 2026-12-08 */
+section.spic-sec{background:#fff!important}
+
+/* 밤부 비스코스 상단 = 리뷰 상단 스타일 (정사각 사진 + 하단 그라디언트 + 타이틀) 2026-12-08 */
+section.bb-sec{padding-top:0!important}
+.bb-top{position:relative;aspect-ratio:1/1;margin:0 -15px;padding:0 15px 6px;display:flex;flex-direction:column;justify-content:flex-end;background:url('img/bb_hero.jpg') center center / cover no-repeat}
+.bb-top::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(to bottom,rgba(255,255,255,0) 0%,rgba(255,255,255,0) 60%,rgba(255,255,255,.8) 84%,#fff 100%)}
+.bb-top>*{position:relative;z-index:1}
+.bb-top .bb-eyebrow{font-size:15px;font-weight:300;letter-spacing:.06em;color:#0ABAB5}
+.bb-top .bb-title{margin-top:12px;font-size:29px;font-weight:400;line-height:1.35;letter-spacing:-.03em;color:#212121}
+.bb-top .bb-title strong{font-weight:800;color:#212121}
+
+/* 밤부 섹션 cause-card 스타일 2026-12-09 */
+.bb-causes{margin-top:44px}
+.bb-causes .cause-img img{width:100%;height:100%;object-fit:cover;display:block}
+.bb-causes .cause-body b{color:#0ABAB5}
+.bb-causes .bb-steps{margin:18px 4px 0}
+.bb-causes .bb-chart{margin-top:22px}
+.bb-causes .bb-src{text-align:left}
+/* 몇 장이면: 이미지+장수 2026-12-09 */
+.lf-sets{margin-top:6px;text-align:left}
+.lf-set{display:grid;grid-template-columns:132px 1fr;gap:18px;align-items:center;padding:16px 0}
+.lf-set + .lf-set{border-top:1px solid #E8E5DE}
+.lf-img{aspect-ratio:1/1;border-radius:12px;overflow:hidden;background:#F7F6F3}
+.lf-img img{width:100%;height:100%;object-fit:cover;display:block}
+.lf-cnt{font-size:40px;font-weight:800;line-height:1;letter-spacing:-.03em;color:#0ABAB5}
+.lf-cnt small{margin-left:2px;font-size:18px;font-weight:700;color:#212121}
+.lf-name{margin-top:10px;font-size:14.5px;font-weight:700;color:#212121}
+.lf-price{margin-top:4px;font-size:14px;color:#757575}
+
+/* 상품 구성 1P~4P (spicule pg-card 디자인) 2026-12-09 */
+section.pg-sec{background:#fff;padding:80px 15px 70px;text-align:center}
+.pg-sec .pg-card{margin-top:14px;padding:18px;text-align:left;background:#fff;border:1px solid #E8E5DE;border-radius:16px;box-shadow:0 6px 18px rgba(10,186,181,.07)}
+.pg-sec .section-subtitle+.pg-card{margin-top:30px}
+.pg-tag{display:inline-block;padding:4px 12px;border:1px solid #0ABAB5;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.06em;color:#0ABAB5;background:#fff}
+.pg-title{margin-top:10px;font-size:18px;font-weight:800;color:#212121;letter-spacing:-.02em}
+.pg-img{margin-top:12px;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:#F7F6F3}
+.pg-img img{width:100%;height:100%;object-fit:cover;display:block}
+.pg-meta{margin-top:12px;font-size:14px;color:#363636}
+.pg-meta strong{color:#0ABAB5;font-weight:800}
 </style>
 </head>
 <body>
@@ -1765,42 +1846,6 @@ section.cmp2-sec{padding-left:20px!important;padding-right:20px!important}
   <p class="band-cap">UNCOMMON TOWEL · THE SOFT</p>
 </section>
 
-<!-- [07] 결과: 흡수 -->
-<section class="result-sec">
-  <h2 class="rs-title rv-up" style="text-align:left">눈으로 확인하는<br><strong>흡수력의 차이</strong></h2>
-  <p class="rs-meta fl-meta rs-absorb-meta">문지르지 않고 가볍게 눌러 닦아도,<br>도톰한 루프가 물기를 머금어요.</p>
-
-  <div class="rs-pair rv-up">
-    <figure class="rs-vs"><div class="rs-ph" role="img" aria-label="일반 수건 흡수 테스트 영상 자리">일반 수건<br>흡수 테스트 GIF</div><figcaption class="on rs-cap-gray">일반 수건</figcaption></figure>
-    <figure class="rs-vs"><div class="rs-ph" role="img" aria-label="언커먼 타올 흡수 테스트 영상 자리">언커먼 타올<br>흡수 테스트 GIF</div><figcaption class="on">언커먼 타올</figcaption></figure>
-  </div>
-</section>
-
-<!-- [08] 건조 그래프 -->
-<section class="flow-sec">
-  <svg class="fl-dot" viewBox="-55 -55 110 110" aria-hidden="true"><defs><radialGradient id="flDropG" cx="0" cy="10" r="46" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7FE6E1"/><stop offset=".55" stop-color="#0ABAB5"/><stop offset="1" stop-color="#078A86"/></radialGradient></defs><path d="M0 -44C14 -22 30 -6 30 14A30 30 0 0 1 -30 14C-30 -6 -14 -22 0 -44Z" fill="url(#flDropG)"/></svg>
-  <h2 class="rs-title fl-title rv-up">2배 이상 빠른<br><strong>언커먼 타올의 건조력</strong></h2>
-  <p class="rs-meta fl-meta">장당 220g의 도톰한 한 장이지만,<br>루프 사이로 공기가 지나가 오래 젖어 있지 않아요.</p>
-  <div class="fl-box">
-    <div class="rs-line rv-up"><svg viewBox="0 0 320 230" fill="none" font-family="Pretendard,sans-serif" overflow="visible" aria-label="건조 시간 비교 세로 막대그래프: 면 페이스타월 106g 380분, 면 페이스타월 63g 255분, 언커먼 타올 220g 146분">
-      <path class="fb-bar" d="M27 180V48Q27 40 35 40H75Q83 40 83 48V180Z" fill="#C9C6BF"/>
-      <text x="55" y="30" font-size="13" font-weight="700" fill="#757575" text-anchor="middle">6시간 20분</text>
-      <path class="fb-bar" d="M132 180V94Q132 86 140 86H180Q188 86 188 94V180Z" fill="#C9C6BF"/>
-      <text x="160" y="76" font-size="13" font-weight="700" fill="#757575" text-anchor="middle">4시간 15분</text>
-      <path class="fb-bar" d="M237 180V134Q237 126 245 126H285Q293 126 293 134V180Z" fill="#0ABAB5"/>
-      <text x="265" y="114" font-size="14" font-weight="800" fill="#0ABAB5" text-anchor="middle">2시간 26분</text>
-      <text x="55" y="217" font-size="12" fill="#363636" text-anchor="middle">면 페이스타월</text>
-      <text x="55" y="198" font-size="10" fill="#999" text-anchor="middle">중량 106g</text>
-      <text x="160" y="217" font-size="12" fill="#363636" text-anchor="middle">면 페이스타월</text>
-      <text x="160" y="198" font-size="10" fill="#999" text-anchor="middle">중량 63g</text>
-      <text x="265" y="217" font-size="12.5" font-weight="800" fill="#212121" text-anchor="middle">언커먼 타올</text>
-      <text x="265" y="198" font-size="10" font-weight="700" fill="#0ABAB5" text-anchor="middle">중량 220g</text>
-      <path d="M8 180h304" stroke="#555" stroke-width="1.4"/>
-    </svg></div>
-  </div>
-  <p class="note fl-note">* 면 페이스타월: 石川県消費生活支援センター「フェイスタオルのテスト結果」(2016) 면 100% 6개 제품 중 가장 오래 걸린 제품(106.4g, 380분)과 가장 짧은 제품(62.8g, 255분).<br>* 언커먼 타올: FITI시험연구원 건조속도 시험 146분(항온항습 조건). 두 시험은 방법·조건이 다르며 같은 조건에서 비교한 결과가 아닙니다. 가정에서의 건조 시간은 습도·통풍에 따라 다릅니다.</p>
-</section>
-
 <!-- [09] 대표 스토리 -->
 <section class="founder">
   <h2 class="fd-title rv-up">한 올에서 시작되는<br>하루의 첫 감각</h2>
@@ -1829,11 +1874,88 @@ section.cmp2-sec{padding-left:20px!important;padding-right:20px!important}
 <!-- [14] 그래서 만들었습니다 -->
 <section class="made-sec">
   <div class="u1-made">
-    <span class="u1-made-lead rv-up">그래서, 이 다섯 가지 고민을 하나씩 짚어<br>한 장을 만들었습니다</span>
+    <span class="u1-made-lead rv-up">이런 불편함을 없앤 타올을 만들기 위해<br>수백 번의 테스트를 거쳐 만들었습니다.</span>
     <i class="lw-line u1-made-line rv-up"></i>
     <span class="sg-big u1-made-big rv-up"><img class="u1-made-logo" src="img/logo_dark.svg" alt="UNCOMMON TOWEL 언커먼 타올">밤부 비스코스 페이스타월</span>
     <img class="sg-img u1-made-img rv-up" src="img/made.jpg" alt="벤치에 쌓인 언커먼 타올" loading="lazy">
   </div>
+</section>
+
+<!-- [07] 결과: 흡수 -->
+<section class="result-sec">
+  <p class="sec-no rv-up">01</p>
+  <h2 class="rs-title rv-up" style="text-align:left">눈으로 확인하는<br><strong>흡수력의 차이</strong></h2>
+  <p class="rs-meta fl-meta rs-absorb-meta">문지르지 않고 가볍게 눌러 닦아도,<br>도톰한 루프가 물기를 머금어요.</p>
+
+  <div class="rs-pair rv-up">
+    <figure class="rs-vs"><div class="rs-ph" role="img" aria-label="일반 수건 흡수 테스트 영상 자리">일반 수건<br>흡수 테스트 GIF</div><figcaption class="on rs-cap-gray">일반 수건</figcaption></figure>
+    <figure class="rs-vs"><div class="rs-ph" role="img" aria-label="언커먼 타올 흡수 테스트 영상 자리">언커먼 타올<br>흡수 테스트 GIF</div><figcaption class="on">언커먼 타올</figcaption></figure>
+  </div>
+</section>
+
+<!-- [08] 건조 그래프 -->
+<section class="flow-sec">
+  <svg class="fl-dot" viewBox="-55 -55 110 110" aria-hidden="true"><defs><radialGradient id="flDropG" cx="0" cy="10" r="46" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7FE6E1"/><stop offset=".55" stop-color="#0ABAB5"/><stop offset="1" stop-color="#078A86"/></radialGradient></defs><path d="M0 -44C14 -22 30 -6 30 14A30 30 0 0 1 -30 14C-30 -6 -14 -22 0 -44Z" fill="url(#flDropG)"/></svg>
+  <p class="sec-no rv-up">02</p>
+  <h2 class="rs-title fl-title rv-up">2배 이상 빠른<br><strong>언커먼 타올의 건조력</strong></h2>
+  <p class="rs-meta fl-meta">장당 220g의 도톰한 한 장이지만,<br>루프 사이로 공기가 지나가 오래 젖어 있지 않아요.</p>
+  <div class="fl-box">
+    <div class="rs-line rv-up"><svg viewBox="0 0 320 230" fill="none" font-family="Pretendard,sans-serif" overflow="visible" aria-label="건조 시간 비교 세로 막대그래프: 면 페이스타월 106g 380분, 면 페이스타월 63g 255분, 언커먼 타올 220g 146분">
+      <path class="fb-bar" d="M27 180V48Q27 40 35 40H75Q83 40 83 48V180Z" fill="#C9C6BF"/>
+      <text x="55" y="30" font-size="13" font-weight="700" fill="#757575" text-anchor="middle">6시간 20분</text>
+      <path class="fb-bar" d="M132 180V94Q132 86 140 86H180Q188 86 188 94V180Z" fill="#C9C6BF"/>
+      <text x="160" y="76" font-size="13" font-weight="700" fill="#757575" text-anchor="middle">4시간 15분</text>
+      <path class="fb-bar" d="M237 180V134Q237 126 245 126H285Q293 126 293 134V180Z" fill="#0ABAB5"/>
+      <text x="265" y="114" font-size="14" font-weight="800" fill="#0ABAB5" text-anchor="middle">2시간 26분</text>
+      <text x="55" y="217" font-size="12" fill="#363636" text-anchor="middle">면 페이스타월</text>
+      <text x="55" y="198" font-size="10" fill="#999" text-anchor="middle">중량 106g</text>
+      <text x="160" y="217" font-size="12" fill="#363636" text-anchor="middle">면 페이스타월</text>
+      <text x="160" y="198" font-size="10" fill="#999" text-anchor="middle">중량 63g</text>
+      <text x="265" y="217" font-size="12.5" font-weight="800" fill="#212121" text-anchor="middle">언커먼 타올</text>
+      <text x="265" y="198" font-size="10" font-weight="700" fill="#0ABAB5" text-anchor="middle">중량 220g</text>
+      <path d="M8 180h304" stroke="#555" stroke-width="1.4"/>
+    </svg></div>
+  </div>
+  <p class="note fl-note">* 면 페이스타월: 石川県消費生活支援センター「フェイスタオルのテスト結果」(2016) 면 100% 6개 제품 중 가장 오래 걸린 제품(106.4g, 380분)과 가장 짧은 제품(62.8g, 255분).<br>* 언커먼 타올: FITI시험연구원 건조속도 시험 146분(항온항습 조건). 두 시험은 방법·조건이 다르며 같은 조건에서 비교한 결과가 아닙니다. 가정에서의 건조 시간은 습도·통풍에 따라 다릅니다.</p>
+</section>
+
+<!-- [12] 젖은 수건의 영향 -->
+
+<!-- [특징 03] -->
+<section class="feat-sec">
+  <p class="sec-no rv-up">03</p>
+  <h2 class="rs-title fl-title rv-up">두 번의 공정으로 잡은 잔털<br><strong>털이 남지 않아요</strong></h2>
+  <p class="rs-meta fl-meta">밤부 수건을 쓰면 얼굴에 먼지가 묻어 나온다는 이야기, 들어 보셨죠?<br>언커먼은 잔털이 생기는 과정부터 두 번 잡았어요.</p>
+  <div class="rs-pair dust-pair rv-up">
+    <figure class="rs-vs"><div class="rs-ph" role="img" aria-label="습도를 높여 짜는 직조 공정 이미지 자리">습도를 높여 짜는<br>직조 공정 이미지</div><figcaption class="on">1 습도를 높여 짜요</figcaption><p class="dp-d">실이 촉촉한 상태에서 짜서, 직조 중에 잔털이 덜 일어나요.</p></figure>
+    <figure class="rs-vs"><div class="rs-ph" role="img" aria-label="염색 전 섬유를 털어내는 공정 이미지 자리">염색 전 섬유를<br>털어내는 공정 이미지</div><figcaption class="on">2 한 번 더 털어내요</figcaption><p class="dp-d">염색 전에 빠질 섬유를 미리 떨어뜨린 뒤 건조해요.</p></figure>
+  </div>
+</section>
+
+<!-- [특징 04] -->
+<section class="feat-sec">
+  <p class="sec-no rv-up">04</p>
+  <h2 class="rs-title fl-title rv-up">매끄러운 밤부 비스코스 원사<br><strong>부드럽게 닿아요</strong></h2>
+  <p class="rs-meta fl-meta">대나무 펄프에서 뽑은 비스코스 실은 표면이 매끄럽고 굵기가 고르게 뽑혀요.<br>세안 직후 얼굴에도 부드럽게 닿아요.</p>
+  <div class="feat-img rv-up"><img src="img/u1_2.jpg" alt="도톰한 수건과 라벨" loading="lazy"></div>
+</section>
+
+<!-- [특징 05] -->
+<section class="feat-sec">
+  <p class="sec-no rv-up">05</p>
+  <h2 class="rs-title fl-title rv-up">세탁 견뢰도 4~5급*<br><strong>색이 오래가요</strong></h2>
+  <p class="rs-meta fl-meta">세탁할 때 색이 빠지는 정도를 보는 시험에서 1~5급 중 4~5급을 받았어요.</p>
+  <div class="feat-img rv-up"><img src="img/u1_5.jpg" alt="색색이 쌓인 수건" loading="lazy"></div>
+  <p class="note fl-note">* 시험 수치는 FITI시험연구원 시험 시료 기준이며, 사용 환경에 따라 다를 수 있습니다.</p>
+</section>
+
+<!-- [특징 06 항균] -->
+<section class="feat-sec">
+  <p class="sec-no rv-up">06</p>
+  <h2 class="rs-title fl-title rv-up">세균 감소율 99.9%*<br><strong>젖은 수건도 안심이에요</strong></h2>
+  <p class="rs-meta fl-meta">축축하게 걸어 둔 수건, 세균이 신경 쓰이죠.<br>항균 가공을 거친 시료로 시험해 황색포도상구균 99.9%, 폐렴균 95.0% 감소를 확인했어요.</p>
+  <div class="feat-img rv-up"><img src="img/u1_3.jpg" alt="햇빛 드는 욕실의 수건 바구니" loading="lazy"></div>
+  <p class="note fl-note">* FITI시험연구원(2024), KS K 0693 시험 결과입니다. 항균 가공을 거친 시료 기준이며, 원료 자체의 효과가 아닙니다. 사용·세탁 환경에 따라 다를 수 있습니다.</p>
 </section>
 
 <!-- [비교표] 2026-12-07 -->
@@ -1863,79 +1985,6 @@ section.cmp2-sec{padding-left:20px!important;padding-right:20px!important}
   <p class="note cmp2-note">※ 일반 수건 항목은 고객들이 자주 말하는 고민과 일반적인 특성을 정리한 것으로, 제품마다 다를 수 있습니다.<br>* 건조 시간은 시험 시료 기준이며, 사용 환경에 따라 다릅니다.</p>
 </section>
 
-<!-- [12] 젖은 수건의 영향 -->
-
-
-<!-- [13] 도톰하고 보송해지면 -->
-<section class="up1-sec">
-  <div class="u1-top" role="img" aria-label="바구니에 담긴 언커먼 타올">
-    <p class="rv-eyebrow rv-up">SOFT &amp; DRY</p>
-    <h2 class="rv-title rv-up">얼굴 수건이 도톰하고 보송해지면,<br><strong>어떤 변화가 생길까?</strong></h2>
-  </div>
-  <div class="u1-thermo rv-up" id="u1Thermo" data-from="150" data-to="220">
-    <div class="hg-norm" style="left:54.29%"><span class="hg-badge">언커먼</span><span class="hg-range">220g · 146분 건조</span><i class="hg-arrow"></i></div>
-    <div class="hg-ticks"><span style="left:14.29%">150g</span><span style="left:42.86%">200g</span><span style="left:71.43%">250g</span></div>
-    <div class="hg-bar">
-      <div class="hg-fill"></div>
-      <i class="hg-v" style="left:14.29%"></i><i class="hg-v" style="left:42.86%"></i><i class="hg-v" style="left:71.43%"></i>
-      <i class="hg-h" style="top:33.33%"></i><i class="hg-h" style="top:66.67%"></i>
-      <i class="hg-line" style="left:54.29%"></i>
-      <div class="hg-pin"><span class="hg-bub">장당 <b class="tm-num">150</b>g</span></div>
-    </div>
-    <ul class="hg-labels">
-      <li style="left:4%"><span>얇고 가벼움</span><span>빨리 마르지만</span><span>금방 젖음</span></li>
-      <li style="left:72%"><span>두껍고 무거움</span><span>넉넉하지만</span><span>늦게 마름</span></li>
-      <li class="on" style="left:38%"><span>도톰한 220g</span><span>146분 건조*</span></li>
-    </ul>
-  </div>
-  <div class="u1-grid">
-    <div class="u1-card rv-up"><span class="u1-ic"><img src="img/u1_1.jpg" alt="밤부 비스코스 루프 확대" loading="lazy"></span><h3>털이 남지 않아요</h3><p class="u1-v">젖은 직조 · 먼지 없이 짠 루프</p><p class="u1-d">세안 직후 얼굴에 가장 먼저 닿는 게 수건이에요. 닦은 뒤 하얀 털이 남지 않고, 매끄러운 루프가 부드럽게 닿아요.</p></div>
-    <div class="u1-card rv-up"><span class="u1-ic"><img src="img/u1_2.jpg" alt="도톰한 수건과 라벨" loading="lazy"></span><h3>한 번에 닦여요</h3><p class="u1-v">도톰한 220g 루프</p><p class="u1-d">넉넉한 루프가 물기를 머금어, 여러 번 문지르지 않고 가볍게 눌러만 줘도 돼요.</p></div>
-    <div class="u1-card rv-up"><span class="u1-ic"><img src="img/u1_3.jpg" alt="햇빛 드는 욕실의 수건 바구니" loading="lazy"></span><h3>욕실이 보송해져요</h3><p class="u1-v">건조속도 시험 146분*</p><p class="u1-d">젖은 수건이 오래 걸려 있지 않아 욕실의 꿉꿉함을 덜어요.</p></div>
-    <div class="u1-card rv-up"><span class="u1-ic"><img src="img/u1_4.jpg" alt="욕조에 걸어 둔 수건" loading="lazy"></span><h3>빨래 부담이 줄어요</h3><p class="u1-v">빨리 마르는 한 장</p><p class="u1-d">세탁 후에도 오래 젖어 있지 않아, 덜 마른 수건을 다시 빠는 일이 줄어요.</p></div>
-    <div class="u1-card rv-up"><span class="u1-ic"><img src="img/u1_5.jpg" alt="색색이 쌓인 수건" loading="lazy"></span><h3>색이 오래가요</h3><p class="u1-v">세탁 견뢰도 4~5급*</p><p class="u1-d">세탁할 때 색이 빠지는 정도를 보는 시험에서 1~5급 중 4~5급을 받았어요.</p></div>
-    <div class="u1-card rv-up"><span class="u1-ic"><img src="img/u1_6.jpg" alt="벤치에 쌓아 둔 수건" loading="lazy"></span><h3>얼굴 수건을 따로 두게 돼요</h3><p class="u1-v">40×80cm 페이스타월</p><p class="u1-d">몸 닦는 큰 수건과 나눠, 얼굴에 닿는 한 장을 따로 쓰기 좋은 크기예요.</p></div>
-  </div>
-  <p class="note" style="text-align:center">* 시험 수치는 FITI시험연구원 시험 시료 기준이며, 사용 환경에 따라 다를 수 있습니다.</p>
-</section>
-
-<!-- [17] 심지어 + 막대그래프 -->
-<section class="cause-sec ka-sec">
-  <div class="cause-card key rv-up">
-    <p class="ka-even">심지어</p>
-    <h3 class="cause-title">두꺼우면 늦게 마르고<br><strong>얇으면 금방 젖습니다.</strong></h3>
-    <div class="cause-img ac2 rv-up"><div class="ac2-box"><p class="ac2-cap">40×80cm 타올, 무게별 건조 시간</p>
-<p class="cause-body ac2-body">수건은 무거울수록 물을 오래 머금습니다. 그래서 도톰함과 빠른 건조는 함께 갖기 어려웠죠. 언커먼은 220g으로 도톰하면서도, 얇은 수건에 가까운 시간 안에 말랐습니다.</p>
-<div class="vb"><div class="vb-grid"><span>250분</span><span>200</span><span>150</span><span>100</span><span>50</span><span>0</span></div><div class="vb-cols"><div class="vb-col"><span class="vb-v">약 120분</span><i class="vb-b" style="--h:48"></i><span class="vb-n">얇은 면<br>130~150g</span></div><div class="vb-col"><span class="vb-v">약 170분</span><i class="vb-b" style="--h:68"></i><span class="vb-n">호텔 면<br>190~200g</span></div><div class="vb-col"><span class="vb-v">약 210분</span><i class="vb-b" style="--h:84"></i><span class="vb-n">헤비 면<br>220~250g</span></div><div class="vb-col my"><span class="vb-v">146분</span><i class="vb-b" style="--h:58.4"></i><span class="vb-n">언커먼<br>220g</span></div></div></div>
-</div>
-<ol class="hg-src"><li>얇은 면·호텔 면·헤비 면 타올: 시험기관 연구원이 제시한 중량별 건조 시간 참고 범위의 중간값</li><li>언커먼 타올: FITI시험연구원 건조속도 시험 결과(시료 UNCOMMON TOWEL-THE SOFT)</li></ol>
-<p class="hg-note">* 같은 조건에서 직접 비교한 시험 결과가 아니며, 특정 브랜드 제품을 뜻하지 않습니다. 실제 건조 시간은 사용 환경에 따라 다릅니다.</p></div>
-  </div>
-</section>
-
-<!-- [18] 결론 -->
-<section class="conclusion">
-  <p class="cc-lead cc-lead2 rv-up">필요한 건<br>두껍기만 한 수건이 아니라</p>
-  <i class="lw-line cc-line rv-up"></i>
-  <p class="cc-big rv-up">먼지 없이 도톰하고<br>빨리 마르는 한 장입니다</p>
-  <div class="cc-img rv-up"><img src="img/cc.jpg" alt="욕조 가장자리에 걸친 언커먼 타올" loading="lazy"></div>
-  <p class="cc-note">* 건조 시간은 시험 시료 기준이며, 사용 환경에 따라 다릅니다.</p>
-</section>
-
-
-<!-- [20] 원리 3단계 -->
-<section class="how-sec">
-  <p class="how-eyebrow rv-up">밤부 비스코스 원사와 숨 쉬는 루프</p>
-  <h2 class="section-title rv-up">도톰한데 빨리 마르는<br><strong>언커먼의 원리</strong></h2>
-  <div class="how-list">
-    <div class="how-row s1 rv-up"><div class="how-fig"><img src="img/how1.jpg" alt="밤부 비스코스 루프 사이로 물방울이 스며드는 확대 이미지" loading="lazy"></div><div class="how-txt"><span class="how-no">STEP 01</span><h3>머금고</h3><p>물과 잘 어울리는 셀룰로오스 섬유,<br>밤부 비스코스가 세안 후 물기를 끌어당깁니다.</p></div></div>
-    <div class="how-row s2 rv-up"><div class="how-fig"><img src="img/how2.jpg" alt="피부에 닿은 루프가 물기를 거두는 확대 이미지" loading="lazy"></div><div class="how-txt"><span class="how-no">STEP 02</span><h3>거두고</h3><p>촘촘하게 세운 루프가 얼굴에 먼저 닿아,<br>문지르지 않고 눌러만 줘도 물기를 거둡니다.</p></div></div>
-    <div class="how-row s3 rv-up"><div class="how-fig"><img src="img/how3.jpg" alt="루프 사이로 공기가 지나며 수분이 날아가는 확대 이미지" loading="lazy"></div><div class="how-txt"><span class="how-no">STEP 03</span><h3>날려 보내고</h3><p>루프 사이로 공기가 지나가도록 짜,<br>220g의 도톰함에도 시험에서<br>146분 만에 말랐습니다.</p></div></div>
-  </div>
-  <p class="how-tech">장당 <b>220g · 40×80cm</b>, 루프 설계로 완성한 한 장</p>
-  <p class="note">* 원리는 브랜드 설명이며, 이미지는 이해를 돕기 위한 연출 이미지입니다. 건조 시간은 시험 시료 기준입니다.</p>
-</section>
-
 <!-- [21] 7가지 디테일 -->
 <section class="spic-sec">
   <h2 class="section-title rv-up">한 장에 담은<br><strong>7가지 디테일</strong></h2>
@@ -1956,38 +2005,43 @@ section.cmp2-sec{padding-left:20px!important;padding-right:20px!important}
 
 <!-- [21b] 밤부 비스코스 어필 -->
 <section class="bb-sec">
-  <p class="bb-eyebrow rv-up">BAMBOO VISCOSE</p>
-  <h2 class="bb-title rv-up">대나무에서 온 실,<br><strong>밤부 비스코스</strong></h2>
+  <div class="bb-top"><p class="bb-eyebrow rv-up">BAMBOO VISCOSE</p>
+  <h2 class="bb-title rv-up">대나무에서 온 실,<br><strong>밤부 비스코스</strong></h2></div>
   <p class="bb-lead rv-up">언커먼 타올은 <b>대나무 펄프에서 뽑은<br>밤부 비스코스(레이온) 100%</b>로 짰습니다.</p>
-  <figure class="bb-hero rv-up"><img src="img/bb_hero.jpg" alt="햇살 드는 대나무 숲" loading="lazy"></figure>
 
-  <div class="bb-journey rv-up">
-    <img src="img/bb_fiber.jpg" alt="대나무 줄기, 펄프, 섬유, 실" loading="lazy">
-    <ol class="bb-steps"><li><b>대나무</b></li><li><b>펄프</b></li><li><b>섬유</b></li><li><b>실</b></li></ol>
-    <p class="bb-cap">대나무를 펄프로 만든 뒤, 녹여서 가늘고 고른 실로 다시 뽑아냅니다.</p>
-  </div>
-
-  <div class="bb-list">
-    <div class="bb-card rv-up">
-      <span class="bb-no">01</span>
-      <h3>매끄럽고 부드러운 감촉</h3>
-      <p>비스코스 섬유는 표면이 매끄럽고 굵기가 고르게 뽑혀, 면보다 <b>부드럽게 닿고 은은한 광택</b>이 돕니다. 세안 직후 예민한 얼굴에 닿는 수건에 잘 맞는 이유예요.</p>
-      <img src="img/bb_touch.jpg" alt="부드러운 밤부 비스코스 루프를 누르는 손" loading="lazy">
+  <div class="causes bb-causes">
+    <div class="cause-card rv-up">
+      <span class="cause-no">1</span>
+      <h3 class="cause-title">대나무에서<br>실이 되기까지</h3>
+      <div class="cause-img"><img src="img/bb_fiber.jpg" alt="대나무 줄기, 펄프, 섬유, 실" loading="lazy"></div>
+      <ol class="bb-steps"><li><b>대나무</b></li><li><b>펄프</b></li><li><b>섬유</b></li><li><b>실</b></li></ol>
+      <p class="cause-body">대나무를 펄프로 만든 뒤, 녹여서 가늘고 고른 실로 다시 뽑아냅니다.</p>
     </div>
-    <div class="bb-card rv-up">
-      <span class="bb-no">02</span>
-      <h3>물과 친한 섬유</h3>
-      <p>비스코스는 셀룰로오스 섬유라 물과 잘 어울려요. 섬유가 공기 중 수분을 머금는 정도(공정 수분율)를 보면 <b>면보다 높습니다.</b></p>
-      <div class="bb-bars">
-        <div><span>비스코스(레이온)</span><i style="--w:100%"></i><b>11.0%</b></div>
-        <div><span>면</span><i style="--w:77%"></i><b>8.5%</b></div>
-      </div>
+    <div class="cause-card rv-up">
+      <span class="cause-no">2</span>
+      <h3 class="cause-title">매끄럽고<br>부드러운 감촉</h3>
+      <div class="cause-img"><img src="img/bb_touch2.jpg" alt="언커먼 타올 루프 표면" loading="lazy"></div>
+      <p class="cause-body">비스코스 섬유는 표면이 매끄럽고 굵기가 고르게 뽑혀, 면보다 <b>부드럽게 닿고 은은한 광택</b>이 돕니다. 세안 직후 예민한 얼굴에 닿는 수건에 잘 맞는 이유예요.</p>
+    </div>
+    <div class="cause-card rv-up">
+      <span class="cause-no">3</span>
+      <h3 class="cause-title">물과 친한 섬유</h3>
+      <div class="fl-box bb-chart"><div class="rs-line"><svg viewBox="0 0 320 230" fill="none" font-family="Pretendard,sans-serif" overflow="visible" aria-label="공정 수분율 비교 세로 막대그래프: 면 8.5%, 비스코스(레이온) 11.0%">
+        <path class="fb-bar" d="M77 180V80Q77 72 85 72H125Q133 72 133 80V180Z" fill="#C9C6BF"/>
+        <text x="105" y="60" font-size="14" font-weight="700" fill="#757575" text-anchor="middle">8.5%</text>
+        <path class="fb-bar" d="M187 180V48Q187 40 195 40H235Q243 40 243 48V180Z" fill="#0ABAB5"/>
+        <text x="215" y="28" font-size="15" font-weight="800" fill="#0ABAB5" text-anchor="middle">11.0%</text>
+        <text x="105" y="206" font-size="12" fill="#363636" text-anchor="middle">면</text>
+        <text x="215" y="206" font-size="12.5" font-weight="800" fill="#212121" text-anchor="middle">비스코스(레이온)</text>
+        <path d="M8 180h304" stroke="#555" stroke-width="1.4"/>
+      </svg></div></div>
+      <p class="cause-body">비스코스는 셀룰로오스 섬유라 물과 잘 어울려요. 섬유가 공기 중 수분을 머금는 정도(공정 수분율)를 보면 <b>면보다 높습니다.</b></p>
       <p class="bb-src">공정 수분율 · ASTM D1909 섬유 일반값 (제품 시험값 아님)</p>
     </div>
-    <div class="bb-card rv-up">
-      <span class="bb-no">03</span>
-      <h3>빨리 자라는 원료</h3>
-      <p>대나무는 매우 빨리 자라고, 베어 낸 뒤에도 뿌리에서 다시 자라는 식물이에요. <b>다시 키워 쓸 수 있는 식물</b>을 실의 원료로 골랐습니다.</p>
+    <div class="cause-card rv-up">
+      <span class="cause-no">4</span>
+      <h3 class="cause-title">빨리 자라는 원료</h3>
+      <p class="cause-body">대나무는 매우 빨리 자라고, 베어 낸 뒤에도 뿌리에서 다시 자라는 식물이에요. <b>다시 키워 쓸 수 있는 식물</b>을 실의 원료로 골랐습니다.</p>
     </div>
   </div>
   <p class="note bb-note">※ 밤부 비스코스는 대나무 펄프를 녹여 다시 뽑은 재생 섬유로, 대나무의 성질이 그대로 남아 있는 천연 섬유는 아닙니다. 항균은 원료가 아니라 별도 가공의 시험 결과이며(위 7가지 디테일 참고), 원료 표기는 제품 소재 기준입니다.</p>
@@ -2016,79 +2070,20 @@ section.cmp2-sec{padding-left:20px!important;padding-right:20px!important}
   <p class="note">* 디자인·상표 등록은 형태와 이름에 관한 권리이며, 제품의 성능을 인증하는 것은 아닙니다. 등록증의 개인정보는 가렸습니다.</p>
 </section>
 
-<!-- [23] 사용시 꼭 알아두세요 -->
-<section class="step-sec">
-  <h2 class="section-title rv-up"><strong>사용시 꼭 알아두세요!</strong></h2>
-  <div class="causes">
-    <div class="cause-card rv-up">
-      <span class="cause-no">1</span>
-      <h3 class="cause-title">처음 받으면<br>한 번 세탁하고 써 주세요</h3>
-      <div class="cause-img"><img src="img/st_1.jpg" alt="상자에 담긴 새 수건"></div>
-      <p class="cause-body">새 수건은 생산·포장 과정에서 남은 성분 때문에 처음엔 물을 덜 먹을 수 있어요. <b>첫 세탁은 다른 빨래와 나눠 단독으로</b> 해 주세요.</p>
-    </div>
-    <div class="cause-card rv-up">
-      <span class="cause-no">2</span>
-      <h3 class="cause-title">접어 두면<br>늦게 말라요</h3>
-      <div class="cause-img"><img src="img/st_3.jpg" alt="욕조에 펴서 걸어 둔 수건"></div>
-      <p class="cause-body">도톰한 수건일수록 걸어 두는 방법이 건조 시간을 좌우해요.</p>
-      <div class="st-box">
-      <div class="pc-time">
-        <div><i></i><b>펴서 걸기</b><span>가장 빨리<br>말라요</span></div>
-        <div><i></i><b>반 접어 걸기</b><span>조금 더<br>걸려요</span></div>
-        <div><i></i><b>뭉쳐 두기</b><span>냄새가 나기<br>쉬워요</span></div>
-      </div>
-      </div>
-      <p class="cause-body">쓴 뒤에는 <b>바로 펴서, 바람이 통하는 곳에</b> 걸어 주세요.</p>
-    </div>
-    <div class="cause-card rv-up">
-      <span class="cause-no">3</span>
-      <h3 class="cause-title">세탁할 때<br>이것만은 지켜 주세요</h3>
-      <div class="cause-img"><img src="img/st_2.jpg" alt="욕조 가장자리에 걸친 수건"></div>
-      <p class="cause-body">루프가 물을 머금는 힘을 오래 지키려면 세탁 방법이 중요해요.</p>
-      <div class="st-box">
-  <div class="sk-card">
-    <h3><svg viewBox="0 0 24 24" fill="none" stroke="#0ABAB5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12.2 3 3 6-6.2"/></svg>이렇게 해 주세요<span>오래 보송하게</span></h3>
-    <ul>
-      <li>30~40℃ 미온수<span>뜨거운 물은 섬유에 부담을 줄 수 있어요.</span></li>
-      <li>중성세제<span>적당량만 넣어 주세요.</span></li>
-      <li>세탁 후 바로 꺼내 펴서 건조<span>젖은 채 세탁기 안에 두지 마세요.</span></li>
-    </ul>
-  </div>
-  <div class="sk-card stop">
-    <h3><svg viewBox="0 0 24 24" fill="#0ABAB5"><path d="M10.3 3.9 1.8 18.2A2 2 0 0 0 3.5 21h17a2 2 0 0 0 1.7-2.8L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>피해 주세요<span>흡수가 떨어져요</span></h3>
-    <ul>
-      <li>섬유유연제 — 루프를 코팅해 흡수를 떨어뜨릴 수 있어요</li>
-      <li>표백제</li>
-      <li>고온 건조 — 건조기는 저온으로 짧게</li>
-    </ul>
-    <p class="sk-do"><b>제품 라벨의 취급 표시</b>를 먼저 확인해 주세요.</p>
-  </div>
-      </div>
-    </div>
-    <div class="cause-card rv-up">
-      <span class="cause-no">4</span>
-      <h3 class="cause-title">루프가 빠져나오면<br>당기지 말고 잘라 주세요</h3>
-      <div class="cause-img"><img src="img/st_4.jpg" alt="수건 가장자리와 루프"></div>
-      <p class="cause-body">수건 표면의 고리(루프)는 어딘가에 걸리면 길게 빠져나올 수 있어요. 당기면 주변 루프까지 풀리니 <b>가위로 짧게 잘라</b> 주세요. 사용에는 문제가 없습니다.</p>
-    </div>
-  </div>
-  <p class="note">관리 방법은 일반적인 밤부 비스코스 수건 기준 안내이며, 제품 라벨의 취급 표시를 우선해 주세요.</p>
-</section>
-
 <!-- [24] 사용법 -->
 <section class="htu-sec">
   <div class="htu-top">
     <img class="bg" src="img/htu_top.jpg" alt="" aria-hidden="true">
-    <p class="rv-eyebrow rv-up">HOW TO USE</p>
-    <h2 class="rv-title rv-up">문지르지 말고,<br><strong>가볍게 눌러 닦으세요</strong></h2>
-    <p class="htu-top-sub rv-up">세안 후 얼굴에 대고 가볍게 눌러 주세요.</p>
+    <p class="rv-eyebrow rv-up">HOW TO WASH</p>
+    <h2 class="rv-title rv-up">오래 보송하게,<br><strong>이렇게 세탁해 주세요</strong></h2>
+    <p class="htu-top-sub rv-up">루프가 물을 머금는 힘을 오래 지키는 방법이에요.</p>
   </div>
-  <div class="htu-step rv-up"><div class="htu-img"><img src="img/syn_towel.jpg" alt="언커먼 타올 한 장"></div><div><span class="htu-badge">STEP 1</span><p class="htu-title">얼굴에 가볍게 대기</p><p class="htu-body">세안 후 수건을 펼쳐 얼굴 전체에 가볍게 대 주세요.</p></div></div>
-  <div class="htu-step rv-up"><div class="htu-img"><img src="img/htu_2.jpg" alt="욕조 가장자리에 걸친 수건"></div><div><span class="htu-badge">STEP 2</span><p class="htu-title">가볍게 눌러 물기 거두기</p><p class="htu-body">문지르지 말고 눌러 주세요. 루프가 물기를 머금습니다.</p></div></div>
-  <div class="htu-step rv-up"><div class="htu-img"><img src="img/htu_3.jpg" alt="펴서 걸어 둔 수건"></div><div><span class="htu-badge">STEP 3</span><p class="htu-title">펴서 걸어 말리기</p><p class="htu-body">쓴 뒤에는 접지 말고 펴서 걸어 주세요. 더 빨리 마릅니다.</p></div></div>
+  <div class="htu-step rv-up"><div class="htu-img"><img src="img/syn_towel.jpg" alt="언커먼 타올 한 장"></div><div><span class="htu-badge">STEP 1</span><p class="htu-title">30~40℃ 미온수에 중성세제</p><p class="htu-body">세제는 적당량만 넣어 주세요. 뜨거운 물은 섬유에 부담을 줄 수 있어요.</p></div></div>
+  <div class="htu-step rv-up"><div class="htu-img"><img src="img/htu_2.jpg" alt="욕조 가장자리에 걸친 수건"></div><div><span class="htu-badge">STEP 2</span><p class="htu-title">섬유유연제·표백제는 빼고</p><p class="htu-body">섬유유연제는 루프를 코팅해 흡수를 떨어뜨릴 수 있어요.</p></div></div>
+  <div class="htu-step rv-up"><div class="htu-img"><img src="img/htu_3.jpg" alt="펴서 걸어 둔 수건"></div><div><span class="htu-badge">STEP 3</span><p class="htu-title">바로 꺼내 펴서 말리기</p><p class="htu-body">젖은 채 세탁기 안에 두지 마세요. 건조기는 저온으로 짧게 돌려 주세요.</p></div></div>
   <div class="card htu-warn rv-up">
-    <h3><svg viewBox="0 0 24 24" fill="#F2B233" stroke="#7A4E00" stroke-width="1.4" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18.2A2 2 0 0 0 3.5 21h17a2 2 0 0 0 1.7-2.8L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01" stroke="#5A3A00" stroke-width="2" stroke-linecap="round"/></svg>처음 쓸 땐 이렇게</h3>
-    <p>새 수건은 <strong>한 번 세탁한 뒤</strong> 써 주세요. 얼굴에 닿는 수건은 <strong>매일 또는 이틀에 한 번</strong> 새 수건으로 바꿔 쓰는 것을 권합니다. 섬유유연제는 <strong>넣지 마세요.</strong></p>
+    <h3><svg viewBox="0 0 24 24" fill="#F2B233" stroke="#7A4E00" stroke-width="1.4" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18.2A2 2 0 0 0 3.5 21h17a2 2 0 0 0 1.7-2.8L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01" stroke="#5A3A00" stroke-width="2" stroke-linecap="round"/></svg>처음 세탁할 땐 이렇게</h3>
+    <p>새 수건은 <strong>다른 빨래와 나눠 단독으로</strong> 한 번 세탁한 뒤 써 주세요. 세탁 전 <strong>제품 라벨의 취급 표시</strong>를 먼저 확인해 주세요.</p>
   </div>
 </section>
 
@@ -2104,44 +2099,44 @@ section.cmp2-sec{padding-left:20px!important;padding-right:20px!important}
   <p class="note" style="text-align:center">사이즈와 무게는 측정 방법에 따라 약간의 오차가 있을 수 있습니다.</p>
 </section>
 
-<!-- [24c] 사용 TIP -->
-<section class="tip-sec">
-  <h2 class="section-title rv-up">사용 <strong>TIP</strong></h2>
-  <p class="section-subtitle">오래 보송하게 쓰는 세 가지 습관</p>
-  <div class="tip-grid">
-    <div class="tip rv-up"><span class="tip-tag">세안 후</span><img src="img/tip_1.jpg" alt="세면대 옆 수건"><p><strong>가볍게 눌러</strong><br>닦아 주세요.</p></div>
-    <div class="tip rv-up"><span class="tip-tag">사용 후</span><img src="img/tip_2.jpg" alt="펴서 걸어 둔 수건"><p>바로 <strong>펴서<br>걸어</strong> 주세요.</p></div>
-    <div class="tip rv-up"><span class="tip-tag">TIP</span><img src="img/tip_3.jpg" alt="상자에 담긴 여러 장의 수건"><p>여러 장을 두고<br><strong>매일 바꿔</strong><br>쓰세요.</p></div>
+<section class="pg-sec">
+  <h2 class="section-title rv-up">필요한 만큼<br><strong>골라 담으세요</strong></h2>
+  <p class="section-subtitle rv-up">1장부터 4장까지, 구성에 맞춰 선택해 주세요.</p>
+  <div class="pg-card rv-up">
+    <span class="pg-tag">1P</span>
+    <h3 class="pg-title">1장 구성</h3>
+    <div class="pg-img"><img src="img/pg_1.jpg" alt="언커먼 타올 1장" loading="lazy"></div>
+    <p class="pg-meta"><strong>1장</strong> · 40×80cm 220g</p>
   </div>
-</section>
-
-<!-- [24d] 하루 루틴 -->
-<section class="routine-sec">
-  <p class="eyebrow rv-up">DAILY ROUTINE</p>
-  <h2 class="section-title rv-up">하루 이렇게 쓰면<br><strong>더 오래 보송해요</strong></h2>
-  <p class="section-subtitle">얼굴 수건은 자주 바꾸고,<br>쓴 뒤에는 바로 말리는 게 핵심입니다.</p>
-  <div class="rt-day">
-    <div class="rt-it on rv-up"><span class="rt-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></span><div><h3>아침 세안<span>새 1장</span></h3><p>세안 후 새 수건으로 가볍게 눌러 닦아 주세요.</p></div></div>
-    <div class="rt-it off rv-up"><span class="rt-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0ABAB5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16"/><path d="M7 5v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V5"/></svg></span><div><h3>낮<span>펴서 말리기</span></h3><p>쓴 수건은 접지 말고 펴서 걸어 두세요.</p></div></div>
-    <div class="rt-it on rv-up"><span class="rt-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span><div><h3>저녁 세안<span>같은 1장</span></h3><p>아침에 쓴 수건이 다 말랐다면 저녁까지 써도 괜찮아요.</p></div></div>
-    <div class="rt-it off rv-up"><span class="rt-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0ABAB5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="13" r="4.5"/><path d="M7 6h2"/></svg></span><div><h3>세탁<span>모아서 바로</span></h3><p>다 쓴 수건은 젖은 채 바구니에 오래 두지 말고 세탁해 주세요.</p></div></div>
+  <div class="pg-card rv-up">
+    <span class="pg-tag">2P</span>
+    <h3 class="pg-title">2장 구성</h3>
+    <div class="pg-img"><img src="img/pg_2.jpg" alt="상자에 담긴 언커먼 타올 2장" loading="lazy"></div>
+    <p class="pg-meta"><strong>2장</strong> · 40×80cm 220g</p>
   </div>
-  <div class="rt-rules">
-    <div class="card htu-warn rt-rule rv-up"><h3><svg viewBox="0 0 24 24" fill="none" stroke="#0ABAB5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12.2 3 3 6-6.2"/></svg>유연제 없이, 미온수로</h3><p>섬유유연제는 루프를 코팅해 흡수를 떨어뜨릴 수 있어요. 30~40℃ 물에 중성세제면 충분해요.</p></div>
-    <div class="card htu-warn rt-rule rv-up"><h3><svg viewBox="0 0 24 24" fill="none" stroke="#0ABAB5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12.2 3 3 6-6.2"/></svg>젖은 채 두지 않기</h3><p>젖은 수건을 세탁 바구니에 오래 두면 냄새가 배기 쉬워요. 바로 세탁하거나 펴서 말려 주세요.</p></div>
-    <div class="card htu-warn rt-rule rv-up"><h3><svg viewBox="0 0 24 24" fill="none" stroke="#0ABAB5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12.2 3 3 6-6.2"/></svg>여러 장을 돌려 쓰기</h3><p>한 장을 오래 쓰기보다 여러 장을 번갈아 쓰면 늘 마른 수건을 쓸 수 있어요.</p></div>
+  <div class="pg-card rv-up">
+    <span class="pg-tag">3P</span>
+    <h3 class="pg-title">3장 구성</h3>
+    <div class="pg-img"><img src="img/pg_3.jpg" alt="상자에 담긴 언커먼 타올 3장" loading="lazy"></div>
+    <p class="pg-meta"><strong>3장</strong> · 40×80cm 220g</p>
   </div>
-  <p class="note" style="text-align:center">사용·관리 방법은 일반적인 페이스타월 기준 안내이며, 제품 라벨의 취급 표시를 우선해 주세요.</p>
+  <div class="pg-card rv-up">
+    <span class="pg-tag">4P</span>
+    <h3 class="pg-title">4장 구성</h3>
+    <div class="pg-img"><img src="img/pg_4.jpg" alt="상자에 담긴 언커먼 타올 4장" loading="lazy"></div>
+    <p class="pg-meta"><strong>4장</strong> · 40×80cm 220g</p>
+  </div>
+  <p class="note" style="text-align:center">구성과 가격은 판매 페이지 기준을 따릅니다. 사진 속 색상은 예시입니다.</p>
 </section>
 
 <!-- [24e] 몇 장이면 충분할까 -->
 <section class="life-sec">
   <h2 class="section-title rv-up">몇 장이면<br><strong>충분할까요?</strong></h2>
   <p class="section-subtitle">얼굴 수건은 하루 1장씩 바꿔 쓰는 것을 권해요.<br>식구 수와 세탁 주기에 맞춰 골라 주세요.</p>
-  <div class="lf-bars">
-    <div class="rv-up"><h3>베이직 8장 · 1~2인 추천<span>102,000원</span></h3><div class="lf-bar"><i style="width:40%"></i></div></div>
-    <div class="rv-up"><h3>패밀리 12장 · 3~4인 추천<span>146,880원</span></h3><div class="lf-bar"><i style="width:60%"></i></div></div>
-    <div class="rv-up"><h3>컴플리트 20장 · 대가족·선물<span>238,000원</span></h3><div class="lf-bar"><i style="width:100%"></i></div><div class="lf-ax"><span>0</span><span>4</span><span>8</span><span>12</span><span>16</span><span>20장</span></div></div>
+  <div class="lf-sets">
+    <div class="lf-set rv-up"><div class="lf-img"><img src="img/lf_8.jpg" alt="상자에 담긴 언커먼 타올" loading="lazy"></div><div class="lf-txt"><p class="lf-cnt">8<small>장</small></p><p class="lf-name">베이직 · 1~2인 추천</p><p class="lf-price">102,000원</p></div></div>
+    <div class="lf-set rv-up"><div class="lf-img"><img src="img/lf_12.jpg" alt="돌돌 말아 쌓은 언커먼 타올" loading="lazy"></div><div class="lf-txt"><p class="lf-cnt">12<small>장</small></p><p class="lf-name">패밀리 · 3~4인 추천</p><p class="lf-price">146,880원</p></div></div>
+    <div class="lf-set rv-up"><div class="lf-img"><img src="img/lf_20.jpg" alt="선반에 가득 채운 언커먼 타올" loading="lazy"></div><div class="lf-txt"><p class="lf-cnt">20<small>장</small></p><p class="lf-name">컴플리트 · 대가족·선물</p><p class="lf-price">238,000원</p></div></div>
   </div>
   <p class="lf-msg rv-up">장당 가격은 <b>베이직 12,750원 · 패밀리 12,240원 · 컴플리트 11,900원</b>이에요. 많이 담을수록 할인 폭이 커집니다(<b>25% · 28% · 30%</b>).</p>
   <p class="note" style="text-align:center">정가 136,000원 / 204,000원 / 340,000원 기준 할인율입니다. 구성과 가격은 판매 페이지 기준을 따릅니다.</p>
@@ -2154,7 +2149,7 @@ section.cmp2-sec{padding-left:20px!important;padding-right:20px!important}
 <section class="qna">
   <h2 class="section-title">궁금한 점, <strong>미리 풀어드려요</strong></h2>
   <div class="qna-list">
-    <div class="card"><strong>Q1. 정말 먼지가 나지 않나요?</strong><p>언커먼은 <b>실을 적신 상태로 짜는 방식</b>으로 만들어 먼지가 나지 않도록 했습니다. 처음 받으면 한 번 세탁한 뒤 써 주세요.</p></div>
+    <div class="card"><strong>Q1. 정말 먼지가 나지 않나요?</strong><p>언커먼은 <b>실을 적신 상태로 짜는 방식</b>으로 만들고, 염색 전에 빠질 섬유를 한 번 더 털어낸 뒤 건조해 먼지가 나지 않도록 했습니다. 처음 받으면 한 번 세탁한 뒤 써 주세요.</p></div>
     <div class="card"><strong>Q2. 처음 써 보니 물을 덜 먹는 것 같아요.</strong><p>새 수건은 생산·포장 과정에서 남은 성분 때문에 처음엔 흡수가 덜하게 느껴질 수 있어요. <b>한 번 세탁한 뒤</b> 써 주세요.</p></div>
     <div class="card"><strong>Q3. 두꺼운데 정말 빨리 마르나요?</strong><p>FITI시험연구원 건조속도 시험에서 220g 시료가 <b>146분</b> 만에 말랐습니다. 항온항습 시험실 조건의 결과라 가정에서는 습도·통풍에 따라 달라요. 쓴 뒤 <b>펴서 걸어 두면</b> 더 빨리 마릅니다.</p></div>
     <div class="card"><strong>Q4. 대나무라서 천연 항균인가요?</strong><p>아니요. 대나무에서 유래한 섬유라는 이유만으로 항균성을 말하지 않습니다. 항균 결과(황색포도상구균 99.9%, 폐렴균 95.0% 감소)는 <b>항균 가공을 거친 시료</b>의 시험 결과입니다.</p></div>
