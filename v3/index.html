@@ -1747,6 +1747,101 @@ section.pg-sec{background:#fff;padding:80px 15px 70px;text-align:center}
 .pg-img img{width:100%;height:100%;object-fit:cover;display:block}
 .pg-meta{margin-top:12px;font-size:14px;color:#363636}
 .pg-meta strong{color:#0ABAB5;font-weight:800}
+
+/* ==== 2026-12-10 수정 ==== */
+/* 특징05: 성적서 2장 양쪽 배치 */
+section.feat-sec .feat-docs{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:20px;background:#F7F6F3}
+section.feat-sec .feat-docs figure{margin:0}
+section.feat-sec .feat-docs img{display:block;width:100%;height:auto;border:1px solid #E8E5DE;background:#fff}
+section.feat-sec .feat-docs figcaption{margin-top:8px;font-size:12.5px;color:#757575;text-align:center}
+/* 7가지 디테일: 네 가지 차이(kp2) 스타일 */
+section.spic-sec.sp2{text-align:left;padding:56px 0 56px!important;overflow:hidden;background:#fff!important}
+.sp2 .kp2-title{padding:0!important}
+.sp2 .kp2-en{padding:0!important}
+.sp2-lead{margin-top:18px;font-size:14.5px;line-height:1.7;color:#757575}.sp2-lead strong{color:#212121}
+.sp2-body{margin-top:26px}
+.sp2-img{position:absolute;top:10px;right:-6px;width:40%;height:calc(100% - 10px);margin:0}
+.sp2-img img{position:relative;z-index:1;display:block;width:auto;height:100%;max-width:none;margin-left:auto;filter:drop-shadow(0 12px 18px rgba(33,33,33,.14))}
+.sp2-pill{z-index:3!important;padding:4px 10px 4px 4px!important;font-size:11.5px!important}
+.sp2-pill i,.sp2-k i{font-size:11px!important;font-weight:800!important}
+.sp2-list{width:58%!important;padding:0!important}
+.sp2-list li{padding:18px 0!important}
+.sp2-k{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.06em;color:#0ABAB5}
+.sp2-k i{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:#0ABAB5;color:#fff;font-style:normal}
+.sp2-n{margin-top:6px;font-size:19px;font-weight:800;letter-spacing:-.03em;color:#212121}
+.sp2 .sp-foot{margin-top:28px;font-size:11px;color:#999!important;line-height:1.55}
+/* 구성 카드: 밤부 섹션 cause-card 스타일 */
+.pg-sec .pg-card{margin:0 0 52px!important;padding:0!important;text-align:center!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+.pg-sec .section-subtitle+.pg-card{margin-top:40px!important}
+.pg-sec .pg-no{width:46px;height:46px;font-size:14px;font-weight:800;letter-spacing:.02em}
+.pg-sec .pg-title{margin-top:20px;font-size:23px;font-weight:800;color:#111;line-height:1.45;letter-spacing:-.03em}
+.pg-sec .pg-img{margin-top:22px;aspect-ratio:426/240;border-radius:0}
+.pg-sec .pg-meta{margin-top:16px;font-size:15.5px;color:#222;text-align:center}
+.pg-sec .pg-card:last-of-type{margin-bottom:24px!important}
+/* 몇 장이면: 8·12·20장 가로 1줄 */
+.lf-sets{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px;text-align:center}
+.lf-set{display:block;padding:0}
+.lf-set + .lf-set{border-top:0}
+.lf-img{border-radius:12px}
+.lf-txt{padding-top:12px}
+.lf-cnt{font-size:30px}
+.lf-cnt small{font-size:14px}
+.lf-name{margin-top:8px;font-size:12.5px;line-height:1.45;word-break:keep-all}
+.lf-price{margin-top:4px;font-size:13px;font-weight:700;color:#212121}
+/* 일반 밤부 vs 언커먼 비교표 */
+section.bbc-sec{background:#F7F6F3!important}
+table.cmp2.bbc{font-size:13px;line-height:1.5}
+table.cmp2.bbc thead th{font-size:13px;color:#757575;padding-bottom:12px}
+table.cmp2.bbc thead th:first-child{width:62px}
+table.cmp2.bbc thead th.us{font-size:14px;color:#0ABAB5;padding:14px 4px 12px}
+table.cmp2.bbc tbody th{font-size:12.5px;vertical-align:middle}
+table.cmp2.bbc tbody td{padding:14px 8px;text-align:left;vertical-align:middle}
+table.cmp2.bbc tbody td.us{color:#0A8F8B}
+/* 7가지 디테일 v2: 이미지 왼쪽 + 점·선·원형 이미지·텍스트 오른쪽 2026-12-10 */
+.sp2-body{position:relative;margin-top:30px}
+.sp2-img{position:absolute!important;top:0!important;bottom:0!important;left:0!important;right:auto!important;width:40%!important;height:auto!important;margin:0!important}
+.sp2-img img{position:absolute!important;top:3%;left:50%;transform:translateX(-68%);height:94%!important;width:auto!important;max-width:none;filter:drop-shadow(0 12px 18px rgba(33,33,33,.14))}
+ul.sp2-list{position:relative;z-index:2;list-style:none;margin:0 0 0 44%!important;padding:0!important;width:auto!important}
+.sp2-list li{position:relative;display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:start;padding:24px 0!important;border:0!important}
+.sp2-th{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 4px 14px rgba(33,33,33,.14);position:relative;z-index:2}
+.sp2-k{font-size:11px;font-weight:600;letter-spacing:.04em;color:#999!important;display:block}
+.sp2-n{margin-top:2px;font-size:16px!important;font-weight:800;letter-spacing:-.03em;color:#212121}
+.sp2-list .kp2-d{margin-top:5px;font-size:12.5px;line-height:1.55;color:#757575}
+.sp2-ln{position:absolute;height:1.5px;background:#0ABAB5;transform-origin:left center;transform:rotate(var(--a,0deg)) scaleX(0);transition:transform .7s cubic-bezier(.22,1,.36,1) .05s;z-index:1}
+.sp2-ln i{position:absolute;left:-5px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:#0ABAB5;border:1.5px solid #fff;box-shadow:0 0 0 1px rgba(10,186,181,.25)}
+.sp2-list li.shown .sp2-ln{transform:rotate(var(--a,0deg)) scaleX(1)}
+@media (prefers-reduced-motion:reduce){.sp2-ln{transform:rotate(var(--a,0deg))!important;transition:none!important}}
+/* 시험 섹션 상단 = 밤부 섹션 상단 스타일 (정사각 실험실 사진 + 하단 그라디언트 + 타이틀) 2026-12-10 */
+section.evi-sec{padding-top:0!important;background:#F7F6F3!important}
+.evi-top{position:relative;aspect-ratio:1/1;margin:0 -15px 30px;padding:0 15px 6px;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;background:url('img/uncommontowel-fiti-lab-researcher-testing.webp') center center / cover no-repeat #F7F6F3}
+.evi-top::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(to bottom,rgba(247,246,243,0) 0%,rgba(247,246,243,0) 34%,rgba(247,246,243,.55) 48%,rgba(247,246,243,.9) 58%,#F7F6F3 66%)}
+.evi-top>*{position:relative;z-index:1}
+.evi-top .bb-eyebrow{font-size:15px;font-weight:300;letter-spacing:.06em;color:#0ABAB5}
+.evi-top .bb-title{margin-top:12px;font-size:29px;font-weight:400;line-height:1.35;letter-spacing:-.03em;color:#212121}
+.evi-top .bb-title strong{font-weight:800;color:#212121}
+/* 몇 장이면 섹션 배경 = SIZE 섹션과 동일 2026-12-10 */
+section.life-sec{background:#F7F6F3!important}
+.life-sec .lf-msg{background:#fff!important}
+.docs-pair .dc-frame{aspect-ratio:3/4;background:#E9E7E1;padding:42px 18px 16px;box-sizing:border-box;display:flex;align-items:center;justify-content:center}
+.docs-pair .dc-frame img{width:auto!important;height:100%!important;max-width:100%;object-fit:contain!important;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+/* bbc: 2열 카드형 비교 (스피큘 cmp 스타일) */
+.bbc-sec .cmp2-wrap{margin-top:96px}
+table.cmp2.bbc{border-collapse:separate!important;border-spacing:12px 0!important;margin:0 -12px;width:calc(100% + 24px)!important;table-layout:fixed}
+table.cmp2.bbc thead th:first-child,table.cmp2.bbc tbody th{display:none!important}
+table.cmp2.bbc thead th.bs,table.cmp2.bbc thead th.us{position:relative;background:#fff;padding:72px 10px 18px!important;border:1.5px solid #CFD4D9;border-bottom:0;border-radius:20px 20px 0 0;font-size:16px!important;font-weight:800;line-height:1.4;color:#6E7378!important;vertical-align:top}
+table.cmp2.bbc thead th.us{border-color:#0ABAB5;color:#078A86!important}
+.bbc-head{position:absolute;top:-56px;left:50%;transform:translateX(-50%);width:112px;height:112px;border-radius:50%;overflow:hidden;background:#F2F3F5;border:1.5px solid #CFD4D9;box-sizing:border-box}
+th.us .bbc-head{border-color:#0ABAB5;background:#E8F8F7}
+.bbc-head img{display:block;width:100%!important;height:100%!important;max-width:none!important;margin:0!important;object-fit:cover;border-radius:50%}
+table.cmp2.bbc tbody td{position:relative;background:#fff!important;padding:16px 10px!important;border-top:0!important;border-left:1.5px solid #CFD4D9;border-right:1.5px solid #CFD4D9;text-align:center!important;font-size:13.5px;font-weight:700;line-height:1.45;letter-spacing:-.02em;color:#8C9196!important;vertical-align:top!important;word-break:keep-all}
+table.cmp2.bbc tbody td.us{border-color:#0ABAB5;color:#0A8F8B!important;font-weight:800}
+table.cmp2.bbc tbody td::before{content:attr(data-k);display:block;margin-bottom:5px;font-size:11.5px;font-weight:600;letter-spacing:0;color:#A9ADB2}
+table.cmp2.bbc tbody td.us::before{color:#5CC9C5}
+table.cmp2.bbc tbody td::after{content:"";position:absolute;left:14px;right:14px;top:0;border-top:1px dotted #D9DDE2}
+table.cmp2.bbc tbody td.us::after{border-top-color:rgba(10,186,181,.35)}
+table.cmp2.bbc tbody tr:last-child td{padding-bottom:24px!important;border-bottom:1.5px solid #CFD4D9;border-radius:0 0 20px 20px!important}
+table.cmp2.bbc tbody tr:last-child td.us{border-bottom-color:#0ABAB5}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 </style>
 </head>
 <body>
@@ -1778,7 +1873,7 @@ section.pg-sec{background:#fff;padding:80px 15px 70px;text-align:center}
   <p class="kp2-en rv-up">Uncommon Towel's 4 Points of Difference</p>
   <div class="kp2-body">
     <figure class="kp2-img rv-up">
-      <img src="img/kp_towels.webp" alt="언커먼 타올 라벨이 보이게 접어 쌓은 페이스타월" loading="lazy" width="640" height="1200">
+      <img src="img/kp_towels.webp" alt="언커먼 타올 라벨이 보이게 접어 쌓은 페이스타월" loading="lazy" decoding="async" width="640" height="1200">
       <span class="kp2-pill kp2-p1"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15c2.7-3.5 5.3-3.5 8 0s5.3 3.5 8 0"/><path d="M4 9c2.7-3.5 5.3-3.5 8 0s5.3 3.5 8 0"/></svg></i>SOFT</span>
       <span class="kp2-pill kp2-p2"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5C9.5 7.6 7 10.4 7 14a5 5 0 0 0 10 0c0-3.6-2.5-6.4-5-10.5Z"/></svg></i>ABSORB</span>
       <span class="kp2-pill kp2-p3"><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></svg></i>DRY</span>
@@ -1787,7 +1882,7 @@ section.pg-sec{background:#fff;padding:80px 15px 70px;text-align:center}
     <ul class="kp2-list">
       <li class="rv-up">
         <p class="kp2-k">SOFT</p>
-        <p class="kp2-d">써 본 고객이 먼저<br>"부드럽다"고 말했어요</p>
+        <p class="kp2-d">아기 피부에 써도 될 만큼<br>순하고 부드러워요</p>
       </li>
       <li class="rv-up">
         <p class="kp2-k">ABSORB</p>
@@ -1937,7 +2032,7 @@ section.pg-sec{background:#fff;padding:80px 15px 70px;text-align:center}
   <p class="sec-no rv-up">04</p>
   <h2 class="rs-title fl-title rv-up">매끄러운 밤부 비스코스 원사<br><strong>부드럽게 닿아요</strong></h2>
   <p class="rs-meta fl-meta">대나무 펄프에서 뽑은 비스코스 실은 표면이 매끄럽고 굵기가 고르게 뽑혀요.<br>세안 직후 얼굴에도 부드럽게 닿아요.</p>
-  <div class="feat-img rv-up"><img src="img/u1_2.jpg" alt="도톰한 수건과 라벨" loading="lazy"></div>
+  <div class="feat-img rv-up"><img src="img/uncommontowel-bamboo-terry-soft-loop-texture.webp" alt="촘촘한 루프가 부드럽게 일어난 언커먼 타올 밤부 비스코스 원단 근접 사진" width="1200" height="676" loading="lazy" decoding="async"></div>
 </section>
 
 <!-- [특징 05] -->
@@ -1945,7 +2040,10 @@ section.pg-sec{background:#fff;padding:80px 15px 70px;text-align:center}
   <p class="sec-no rv-up">05</p>
   <h2 class="rs-title fl-title rv-up">세탁 견뢰도 4~5급*<br><strong>색이 오래가요</strong></h2>
   <p class="rs-meta fl-meta">세탁할 때 색이 빠지는 정도를 보는 시험에서 1~5급 중 4~5급을 받았어요.</p>
-  <div class="feat-img rv-up"><img src="img/u1_5.jpg" alt="색색이 쌓인 수건" loading="lazy"></div>
+  <div class="rs-pair dust-pair docs-pair rv-up">
+    <figure class="rs-vs"><div class="dc-frame"><img width="800" height="1131" src="img/doc-fast.webp" alt="FITI 세탁 견뢰도 시험 성적서 표지" loading="lazy" decoding="async"></div><figcaption class="on">1 세탁 견뢰도 4~5급</figcaption><p class="dp-d">세탁할 때 색이 빠지는 정도를 확인한 FITI시험연구원 성적서예요.</p></figure>
+    <figure class="rs-vs"><div class="dc-frame"><img width="800" height="1131" src="img/doc-dim.webp" alt="FITI 치수변화율 시험 성적서 표지" loading="lazy" decoding="async"></div><figcaption class="on">2 치수변화율 시험</figcaption><p class="dp-d">세탁 후 크기가 얼마나 줄어드는지 확인한 FITI시험연구원 성적서예요.</p></figure>
+  </div>
   <p class="note fl-note">* 시험 수치는 FITI시험연구원 시험 시료 기준이며, 사용 환경에 따라 다를 수 있습니다.</p>
 </section>
 
@@ -1986,19 +2084,21 @@ section.pg-sec{background:#fff;padding:80px 15px 70px;text-align:center}
 </section>
 
 <!-- [21] 7가지 디테일 -->
-<section class="spic-sec">
-  <h2 class="section-title rv-up">한 장에 담은<br><strong>7가지 디테일</strong></h2>
-  <p class="sp-lead rv-up">언커먼 타올은 <strong>밤부 비스코스 원사</strong>로 짠 페이스타월입니다.<br>실부터 가장자리, 라벨까지 하나씩 다듬었습니다.</p>
-  <div class="sp-wrap">
-    <div class="sp-figure" role="img" aria-label="걸어 둔 언커먼 타올"></div>
-    <svg class="sp-lines" aria-hidden="true"></svg>
-    <div class="sp-item right c1"><span class="sp-thumb" style="background-image:url('img/sp_yarn.jpg')"></span><p class="sp-label">Yarn</p><h4 class="sp-name">밤부 비스코스 원사</h4><p class="sp-body">대나무 펄프에서 뽑은<br><em>재생 셀룰로오스 섬유</em></p></div>
-    <div class="sp-item left c2"><span class="sp-thumb" style="background-image:url('img/sp_loop.jpg')"></span><p class="sp-label">Loop Pile</p><h4 class="sp-name">촘촘한 루프</h4><p class="sp-body">얼굴에 먼저 닿아<br><em>물기를 거두는</em> 표면</p></div>
-    <div class="sp-item right c3"><span class="sp-thumb" style="background-image:url('img/sp_weight.jpg')"></span><p class="sp-label">Weight</p><h4 class="sp-name">장당 220g</h4><p class="sp-body">40×80cm에 담은<br><em>도톰한 두께</em></p></div>
-    <div class="sp-item left c4"><span class="sp-thumb" style="background-image:url('img/sp_anti.jpg')"></span><p class="sp-label">Wet Weaving</p><h4 class="sp-name">젖은 직조</h4><p class="sp-body">실을 적신 채 짜서<br><em>먼지가 나지 않는</em> 루프</p></div>
-    <div class="sp-item right c5"><span class="sp-thumb" style="background-image:url('img/sp_hatch.jpg')"></span><p class="sp-label">Border</p><h4 class="sp-name">빗금문 가장자리</h4><p class="sp-body">디자인 등록<br><em>제30-1303321호</em></p></div>
-    <div class="sp-item left c6"><span class="sp-thumb" style="background-image:url('img/sp_label.jpg')"></span><p class="sp-label">Label</p><h4 class="sp-name">손으로 단 라벨</h4><p class="sp-body"><em>수봉제</em>로 맞춘<br>라벨 비율과 마감</p></div>
-    <div class="sp-item right c7"><span class="sp-thumb" style="background-image:url('img/sp_color.jpg')"></span><p class="sp-label">Finish</p><h4 class="sp-name">항균 가공</h4><p class="sp-body">황색포도상구균<br><em>99.9% 감소</em> 시험</p></div>
+<section class="spic-sec sp2" aria-labelledby="sp2-title">
+  <h2 class="kp2-title rv-up" id="sp2-title"><strong>한 장에 담은</strong><br>7가지 디테일</h2>
+  <p class="kp2-en rv-up">7 Details in One Uncommon Towel</p>
+  <p class="sp2-lead rv-up">언커먼 타올은 <strong>밤부 비스코스 원사</strong>로 짠 페이스타월입니다.<br>실부터 가장자리, 라벨까지 하나씩 다듬었습니다.</p>
+  <div class="sp2-body">
+    <figure class="sp2-img rv-up"><img src="img/sp_towel2.webp" alt="걸어 둔 아이보리 언커먼 타올 한 장" width="468" height="1164" loading="lazy" decoding="async"></figure>
+    <ul class="sp2-list">
+      <li class="rv-up"><span class="sp2-ln" aria-hidden="true"><i></i></span><img class="sp2-th" src="img/sp_yarn.webp" alt="밤부 비스코스 원사 근접" width="200" height="200" loading="lazy" decoding="async"><div class="sp2-tx"><p class="sp2-k">Yarn</p><p class="sp2-n">밤부 비스코스 원사</p><p class="kp2-d">대나무 펄프에서 뽑은<br>재생 셀룰로오스 섬유</p></div></li>
+      <li class="rv-up" data-tx="0.53" data-ty="0.166"><span class="sp2-ln" aria-hidden="true"><i></i></span><img class="sp2-th" src="img/sp_label.webp" alt="손으로 단 UNCOMMON TOWEL 라벨" width="200" height="200" loading="lazy" decoding="async"><div class="sp2-tx"><p class="sp2-k">Label</p><p class="sp2-n">손으로 단 라벨</p><p class="kp2-d">수봉제로 맞춘<br>라벨 비율과 마감</p></div></li>
+      <li class="rv-up"><span class="sp2-ln" aria-hidden="true"><i></i></span><img class="sp2-th" src="img/sp_weight.webp" alt="도톰하게 접힌 타월 단면" width="200" height="200" loading="lazy" decoding="async"><div class="sp2-tx"><p class="sp2-k">Weight</p><p class="sp2-n">장당 220g</p><p class="kp2-d">40×80cm에 담은<br>도톰한 두께</p></div></li>
+      <li class="rv-up"><span class="sp2-ln" aria-hidden="true"><i></i></span><img class="sp2-th" src="img/sp_anti.webp" alt="젖은 직조로 짠 루프 표면" width="200" height="200" loading="lazy" decoding="async"><div class="sp2-tx"><p class="sp2-k">Wet Weaving</p><p class="sp2-n">젖은 직조</p><p class="kp2-d">실을 적신 채 짜서<br>먼지가 나지 않는 루프</p></div></li>
+      <li class="rv-up"><span class="sp2-ln" aria-hidden="true"><i></i></span><img class="sp2-th" src="img/sp_color.webp" alt="항균 가공을 거친 타월 원단" width="200" height="200" loading="lazy" decoding="async"><div class="sp2-tx"><p class="sp2-k">Finish</p><p class="sp2-n">항균 가공</p><p class="kp2-d">황색포도상구균<br>99.9% 감소 시험*</p></div></li>
+      <li class="rv-up"><span class="sp2-ln" aria-hidden="true"><i></i></span><img class="sp2-th" src="img/sp_loop.webp" alt="촘촘한 타월 루프 근접" width="200" height="200" loading="lazy" decoding="async"><div class="sp2-tx"><p class="sp2-k">Loop Pile</p><p class="sp2-n">촘촘한 루프</p><p class="kp2-d">얼굴에 먼저 닿아<br>물기를 거두는 표면</p></div></li>
+      <li class="rv-up"><span class="sp2-ln" aria-hidden="true"><i></i></span><img class="sp2-th" src="img/sp_hatch.webp" alt="빗금문 가장자리 근접" width="200" height="200" loading="lazy" decoding="async"><div class="sp2-tx"><p class="sp2-k">Border</p><p class="sp2-n">빗금문 가장자리</p><p class="kp2-d">디자인 등록<br>제30-1303321호</p></div></li>
+    </ul>
   </div>
   <p class="sp-foot">* 항균은 원단에 더한 가공의 시험 결과이며, 대나무 원료 자체의 효과가 아닙니다. 반복 세탁 후 유지 여부는 확인되지 않았습니다. 디자인 등록은 형태에 관한 권리이며 제품 성능을 보증하지 않습니다.</p>
 </section>
@@ -2013,15 +2113,14 @@ section.pg-sec{background:#fff;padding:80px 15px 70px;text-align:center}
     <div class="cause-card rv-up">
       <span class="cause-no">1</span>
       <h3 class="cause-title">대나무에서<br>실이 되기까지</h3>
-      <div class="cause-img"><img src="img/bb_fiber.jpg" alt="대나무 줄기, 펄프, 섬유, 실" loading="lazy"></div>
-      <ol class="bb-steps"><li><b>대나무</b></li><li><b>펄프</b></li><li><b>섬유</b></li><li><b>실</b></li></ol>
+      <div class="cause-img"><img src="img/uncommontowel-bamboo-viscose-yarn-cones.webp" alt="아이보리빛 밤부 비스코스 원사 콘을 크릴에 하나씩 거는 모습" width="1200" height="676" loading="lazy" decoding="async"></div>
       <p class="cause-body">대나무를 펄프로 만든 뒤, 녹여서 가늘고 고른 실로 다시 뽑아냅니다.</p>
     </div>
     <div class="cause-card rv-up">
       <span class="cause-no">2</span>
-      <h3 class="cause-title">매끄럽고<br>부드러운 감촉</h3>
-      <div class="cause-img"><img src="img/bb_touch2.jpg" alt="언커먼 타올 루프 표면" loading="lazy"></div>
-      <p class="cause-body">비스코스 섬유는 표면이 매끄럽고 굵기가 고르게 뽑혀, 면보다 <b>부드럽게 닿고 은은한 광택</b>이 돕니다. 세안 직후 예민한 얼굴에 닿는 수건에 잘 맞는 이유예요.</p>
+      <h3 class="cause-title">아기 피부에 닿아도 될 만큼<br>부드러운 감촉</h3>
+      <div class="cause-img"><img width="1200" height="676" src="img/uncommontowel-baby-feet-soft-bamboo-towel.webp" alt="어른 손이 아이보리 언커먼 타올로 아기의 작은 발을 부드럽게 감싸 닦아 주는 모습" loading="lazy" decoding="async"></div>
+      <p class="cause-body">비스코스 섬유는 표면이 매끄럽고 굵기가 고르게 뽑혀, 면보다 부드럽게 닿고 은은한 광택이 돕니다. <b>여린 아기 피부에 닿아도 될 만큼</b> 순한 감촉이에요.</p>
     </div>
     <div class="cause-card rv-up">
       <span class="cause-no">3</span>
@@ -2038,18 +2137,36 @@ section.pg-sec{background:#fff;padding:80px 15px 70px;text-align:center}
       <p class="cause-body">비스코스는 셀룰로오스 섬유라 물과 잘 어울려요. 섬유가 공기 중 수분을 머금는 정도(공정 수분율)를 보면 <b>면보다 높습니다.</b></p>
       <p class="bb-src">공정 수분율 · ASTM D1909 섬유 일반값 (제품 시험값 아님)</p>
     </div>
-    <div class="cause-card rv-up">
-      <span class="cause-no">4</span>
-      <h3 class="cause-title">빨리 자라는 원료</h3>
-      <p class="cause-body">대나무는 매우 빨리 자라고, 베어 낸 뒤에도 뿌리에서 다시 자라는 식물이에요. <b>다시 키워 쓸 수 있는 식물</b>을 실의 원료로 골랐습니다.</p>
-    </div>
   </div>
   <p class="note bb-note">※ 밤부 비스코스는 대나무 펄프를 녹여 다시 뽑은 재생 섬유로, 대나무의 성질이 그대로 남아 있는 천연 섬유는 아닙니다. 항균은 원료가 아니라 별도 가공의 시험 결과이며(위 7가지 디테일 참고), 원료 표기는 제품 소재 기준입니다.</p>
 </section>
 
+<!-- [21c] 일반 밤부 수건 vs 언커먼 타올 2026-12-10 -->
+<section class="cmp2-sec bbc-sec" aria-labelledby="bbc-title">
+  <p class="cmp2-eyebrow rv-up">BAMBOO vs BAMBOO</p>
+  <h2 class="cmp2-title rv-up" id="bbc-title">같은 밤부 수건이라도<br><strong>이렇게 다릅니다</strong></h2>
+  <p class="cmp2-lead rv-up">온라인에서 파는 밤부 세면타월 10종의<br>판매 정보를 살펴보고 비교했어요.</p>
+  <div class="cmp2-wrap rv-up">
+    <table class="cmp2 bbc">
+      <thead><tr><th scope="col"><span class="sr-only">비교 항목</span></th><th scope="col" class="bs"><span class="bbc-head" aria-hidden="true"><img src="img/uncommontowel-generic-bamboo-towel-circle.webp" alt="" width="240" height="240" loading="lazy" decoding="async"></span>조사한 밤부 수건<br>10종</th><th scope="col" class="us"><span class="bbc-head" aria-hidden="true"><img src="img/sp_label.webp" alt="" width="240" height="240" loading="lazy" decoding="async"></span>언커먼 타올</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">소재 표기</th><td data-k="소재 표기">"뱀부얀", "뱀부 100%"처럼 비율이나 레이온 여부를 적지 않은 경우가 많아요</td><td class="us" data-k="소재 표기">밤부 비스코스(레이온) 100%로 정확히 표기</td></tr>
+        <tr><th scope="row">혼방</th><td data-k="혼방">면 50%를 섞은 혼방 제품도 있어요</td><td class="us" data-k="혼방">혼방 없이 밤부 비스코스 100%</td></tr>
+        <tr><th scope="row">중량</th><td data-k="중량">40×80cm 기준 대체로 155~200g</td><td class="us" data-k="중량">40×80cm 장당 220g</td></tr>
+        <tr><th scope="row">제조국</th><td data-k="제조국">한국·베트남·중국 등 제품마다 다르고, 표기가 없는 경우도 있어요</td><td class="us" data-k="제조국">국내 공장에서 직조</td></tr>
+        <tr><th scope="row">털 날림</th><td data-k="털 날림">"먼지가 계속 묻어 나온다"는 구매 후기가 달린 제품도 있어요</td><td class="us" data-k="털 날림">실을 적셔 짜고, 염색 전 한 번 더 털어냄</td></tr>
+        <tr><th scope="row">시험<br>성적서</th><td data-k="시험 성적서">흡수·건조·견뢰도 성적서를 공개한 제품은 찾지 못했어요</td><td class="us" data-k="시험 성적서">흡수·건조·견뢰도·염료·항균 FITI 성적서 공개</td></tr>
+        <tr><th scope="row">항균 표현</th><td data-k="항균 표현">시험 성적서 없이 "항균력"을 내세운 문구도 있어요</td><td class="us" data-k="항균 표현">원료가 아닌 항균 가공의 시험 결과로만 표기</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note cmp2-note">※ 2026년 12월, 국내 온라인 판매처의 밤부 세면타월 10종의 판매 정보 표기를 자체 조사한 결과입니다. 특정 제품을 가리키지 않으며, 제품과 판매 시점에 따라 다를 수 있습니다.<br>※ 대나무로 만든 레이온은 대나무 식물의 항균성을 그대로 갖지 않는다는 것이 미국 연방거래위원회(FTC)의 입장입니다. 출처: FTC, “How to Avoid Bamboozling Your Customers”.</p>
+</section>
+
 <!-- [22] 시험부터 챙겼어요 -->
 <section class="evi-sec">
-  <h2 class="section-title rv-up">매일 얼굴에 닿는 수건,<br><strong>시험부터 챙겼어요</strong></h2>
+  <div class="evi-top" role="img" aria-label="깨끗한 시험실에서 흰 가운과 파란 장갑을 착용한 연구원이 분석 장비에 시료를 넣는 모습"><p class="bb-eyebrow rv-up">LAB TESTED</p>
+  <h2 class="bb-title rv-up">매일 얼굴에 닿는 수건,<br><strong>시험부터 챙겼어요</strong></h2></div>
   <div class="sf-list">
     <div class="sf-item rv-up"><p class="sf-q">염료는 괜찮을까?</p><div class="sf-a"><div><b>알러지성 염료 22종 불검출</b><p>KS K 0736 시험에서 22종 모두 검출한계(20mg/kg) 미만이었어요.</p><small>FITI시험연구원 · 2024</small></div></div><div class="sf-docs"><figure class="sf-doc"><img src="img/doc-allergy.jpg" alt="FITI 알러지성 염료 시험 성적서 표지" loading="lazy"></figure></div></div>
     <div class="sf-item rv-up"><p class="sf-q">젖은 수건, 세균은?</p><div class="sf-a"><div><b>황색포도상구균 99.9% · 폐렴균 95.0% 감소</b><p>항균 가공을 거친 시료를 KS K 0693 방법으로 시험했어요. 원료 덕분이라고 말하지 않습니다.</p><small>FITI시험연구원 · 2024</small></div></div><div class="sf-docs"><figure class="sf-doc"><img src="img/doc-anti.jpg" alt="FITI 항균성 시험 성적서 표지" loading="lazy"></figure></div></div>
@@ -2078,9 +2195,9 @@ section.pg-sec{background:#fff;padding:80px 15px 70px;text-align:center}
     <h2 class="rv-title rv-up">오래 보송하게,<br><strong>이렇게 세탁해 주세요</strong></h2>
     <p class="htu-top-sub rv-up">루프가 물을 머금는 힘을 오래 지키는 방법이에요.</p>
   </div>
-  <div class="htu-step rv-up"><div class="htu-img"><img src="img/syn_towel.jpg" alt="언커먼 타올 한 장"></div><div><span class="htu-badge">STEP 1</span><p class="htu-title">30~40℃ 미온수에 중성세제</p><p class="htu-body">세제는 적당량만 넣어 주세요. 뜨거운 물은 섬유에 부담을 줄 수 있어요.</p></div></div>
-  <div class="htu-step rv-up"><div class="htu-img"><img src="img/htu_2.jpg" alt="욕조 가장자리에 걸친 수건"></div><div><span class="htu-badge">STEP 2</span><p class="htu-title">섬유유연제·표백제는 빼고</p><p class="htu-body">섬유유연제는 루프를 코팅해 흡수를 떨어뜨릴 수 있어요.</p></div></div>
-  <div class="htu-step rv-up"><div class="htu-img"><img src="img/htu_3.jpg" alt="펴서 걸어 둔 수건"></div><div><span class="htu-badge">STEP 3</span><p class="htu-title">바로 꺼내 펴서 말리기</p><p class="htu-body">젖은 채 세탁기 안에 두지 마세요. 건조기는 저온으로 짧게 돌려 주세요.</p></div></div>
+  <div class="htu-step rv-up"><div class="htu-img"><img src="img/uncommontowel-wash-step1-lukewarm-neutral-detergent.webp" alt="미온수와 중성세제를 푼 유리 볼에 담가 둔 아이보리 언커먼 타올" width="800" height="800" loading="lazy" decoding="async"></div><div><span class="htu-badge">STEP 1</span><p class="htu-title">30~40℃ 미온수에 중성세제</p><p class="htu-body">세제는 적당량만 넣어 주세요. 뜨거운 물은 섬유에 부담을 줄 수 있어요.</p></div></div>
+  <div class="htu-step rv-up"><div class="htu-img"><img src="img/uncommontowel-wash-step2-no-fabric-softener.webp" alt="섬유유연제 칸을 비워 둔 세탁기 세제함과 그 위에 접어 둔 언커먼 타올" width="800" height="800" loading="lazy" decoding="async"></div><div><span class="htu-badge">STEP 2</span><p class="htu-title">섬유유연제·표백제는 빼고</p><p class="htu-body">섬유유연제는 루프를 코팅해 흡수를 떨어뜨릴 수 있어요.</p></div></div>
+  <div class="htu-step rv-up"><div class="htu-img"><img src="img/uncommontowel-wash-step3-hang-flat-dry.webp" alt="햇빛 드는 창가 건조대에 반듯하게 펴서 넌 언커먼 타올" width="800" height="800" loading="lazy" decoding="async"></div><div><span class="htu-badge">STEP 3</span><p class="htu-title">바로 꺼내 펴서 말리기</p><p class="htu-body">젖은 채 세탁기 안에 두지 마세요. 건조기는 저온으로 짧게 돌려 주세요.</p></div></div>
   <div class="card htu-warn rv-up">
     <h3><svg viewBox="0 0 24 24" fill="#F2B233" stroke="#7A4E00" stroke-width="1.4" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18.2A2 2 0 0 0 3.5 21h17a2 2 0 0 0 1.7-2.8L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01" stroke="#5A3A00" stroke-width="2" stroke-linecap="round"/></svg>처음 세탁할 땐 이렇게</h3>
     <p>새 수건은 <strong>다른 빨래와 나눠 단독으로</strong> 한 번 세탁한 뒤 써 주세요. 세탁 전 <strong>제품 라벨의 취급 표시</strong>를 먼저 확인해 주세요.</p>
@@ -2103,27 +2220,27 @@ section.pg-sec{background:#fff;padding:80px 15px 70px;text-align:center}
   <h2 class="section-title rv-up">필요한 만큼<br><strong>골라 담으세요</strong></h2>
   <p class="section-subtitle rv-up">1장부터 4장까지, 구성에 맞춰 선택해 주세요.</p>
   <div class="pg-card rv-up">
-    <span class="pg-tag">1P</span>
+    <span class="cause-no pg-no">1P</span>
     <h3 class="pg-title">1장 구성</h3>
-    <div class="pg-img"><img src="img/pg_1.jpg" alt="언커먼 타올 1장" loading="lazy"></div>
+    <div class="pg-img"><img width="800" height="600" src="img/pg_1.webp" alt="언커먼 타올 1장" loading="lazy" decoding="async"></div>
     <p class="pg-meta"><strong>1장</strong> · 40×80cm 220g</p>
   </div>
   <div class="pg-card rv-up">
-    <span class="pg-tag">2P</span>
+    <span class="cause-no pg-no">2P</span>
     <h3 class="pg-title">2장 구성</h3>
-    <div class="pg-img"><img src="img/pg_2.jpg" alt="상자에 담긴 언커먼 타올 2장" loading="lazy"></div>
+    <div class="pg-img"><img width="800" height="600" src="img/pg_2.webp" alt="상자에 담긴 언커먼 타올 2장" loading="lazy" decoding="async"></div>
     <p class="pg-meta"><strong>2장</strong> · 40×80cm 220g</p>
   </div>
   <div class="pg-card rv-up">
-    <span class="pg-tag">3P</span>
+    <span class="cause-no pg-no">3P</span>
     <h3 class="pg-title">3장 구성</h3>
-    <div class="pg-img"><img src="img/pg_3.jpg" alt="상자에 담긴 언커먼 타올 3장" loading="lazy"></div>
+    <div class="pg-img"><img width="800" height="600" src="img/pg_3.webp" alt="상자에 담긴 언커먼 타올 3장" loading="lazy" decoding="async"></div>
     <p class="pg-meta"><strong>3장</strong> · 40×80cm 220g</p>
   </div>
   <div class="pg-card rv-up">
-    <span class="pg-tag">4P</span>
+    <span class="cause-no pg-no">4P</span>
     <h3 class="pg-title">4장 구성</h3>
-    <div class="pg-img"><img src="img/pg_4.jpg" alt="상자에 담긴 언커먼 타올 4장" loading="lazy"></div>
+    <div class="pg-img"><img width="800" height="600" src="img/pg_4.webp" alt="상자에 담긴 언커먼 타올 4장" loading="lazy" decoding="async"></div>
     <p class="pg-meta"><strong>4장</strong> · 40×80cm 220g</p>
   </div>
   <p class="note" style="text-align:center">구성과 가격은 판매 페이지 기준을 따릅니다. 사진 속 색상은 예시입니다.</p>
@@ -2134,9 +2251,9 @@ section.pg-sec{background:#fff;padding:80px 15px 70px;text-align:center}
   <h2 class="section-title rv-up">몇 장이면<br><strong>충분할까요?</strong></h2>
   <p class="section-subtitle">얼굴 수건은 하루 1장씩 바꿔 쓰는 것을 권해요.<br>식구 수와 세탁 주기에 맞춰 골라 주세요.</p>
   <div class="lf-sets">
-    <div class="lf-set rv-up"><div class="lf-img"><img src="img/lf_8.jpg" alt="상자에 담긴 언커먼 타올" loading="lazy"></div><div class="lf-txt"><p class="lf-cnt">8<small>장</small></p><p class="lf-name">베이직 · 1~2인 추천</p><p class="lf-price">102,000원</p></div></div>
-    <div class="lf-set rv-up"><div class="lf-img"><img src="img/lf_12.jpg" alt="돌돌 말아 쌓은 언커먼 타올" loading="lazy"></div><div class="lf-txt"><p class="lf-cnt">12<small>장</small></p><p class="lf-name">패밀리 · 3~4인 추천</p><p class="lf-price">146,880원</p></div></div>
-    <div class="lf-set rv-up"><div class="lf-img"><img src="img/lf_20.jpg" alt="선반에 가득 채운 언커먼 타올" loading="lazy"></div><div class="lf-txt"><p class="lf-cnt">20<small>장</small></p><p class="lf-name">컴플리트 · 대가족·선물</p><p class="lf-price">238,000원</p></div></div>
+    <div class="lf-set rv-up"><div class="lf-img"><img width="520" height="520" src="img/lf_8.webp" alt="상자에 담긴 언커먼 타올" loading="lazy" decoding="async"></div><div class="lf-txt"><p class="lf-cnt">8<small>장</small></p><p class="lf-name">베이직 · 1~2인 추천</p><p class="lf-price">102,000원</p></div></div>
+    <div class="lf-set rv-up"><div class="lf-img"><img width="520" height="520" src="img/lf_12.webp" alt="돌돌 말아 쌓은 언커먼 타올" loading="lazy" decoding="async"></div><div class="lf-txt"><p class="lf-cnt">12<small>장</small></p><p class="lf-name">패밀리 · 3~4인 추천</p><p class="lf-price">146,880원</p></div></div>
+    <div class="lf-set rv-up"><div class="lf-img"><img width="520" height="520" src="img/lf_20.webp" alt="선반에 가득 채운 언커먼 타올" loading="lazy" decoding="async"></div><div class="lf-txt"><p class="lf-cnt">20<small>장</small></p><p class="lf-name">컴플리트 · 대가족·선물</p><p class="lf-price">238,000원</p></div></div>
   </div>
   <p class="lf-msg rv-up">장당 가격은 <b>베이직 12,750원 · 패밀리 12,240원 · 컴플리트 11,900원</b>이에요. 많이 담을수록 할인 폭이 커집니다(<b>25% · 28% · 30%</b>).</p>
   <p class="note" style="text-align:center">정가 136,000원 / 204,000원 / 340,000원 기준 할인율입니다. 구성과 가격은 판매 페이지 기준을 따릅니다.</p>
@@ -2307,6 +2424,29 @@ requestAnimationFrame(f);});},{threshold:.4});io.observe(el);});})();
     requestAnimationFrame(tick);
   }
   requestAnimationFrame(tick);
+})();
+</script>
+<script>
+/* 7가지 디테일: 원형 이미지 → 수건 가장자리까지 점·선 연결 */
+(function(){
+  var body=document.querySelector('.sp2-body');if(!body)return;
+  var img=body.querySelector('.sp2-img img');
+  var E=[0.609,0.756,0.763,0.767,0.765,0.759,0.752,0.75,0.746,0.746,0.741,0.737,0.731,0.726,0.722,0.718,0.707,0.699,0.688,0.679,0.675,0.679,0.684,0.684,0.679,0.675,0.665,0.652,0.639,0.626,0.641,0.66,0.677,0.699,0.72,0.739,0.761,0.782,0.806,0.827,0.85,0.876,0.902,0.929,0.917,0.793,0.643,0.485,0.455,0.427];
+  function place(){
+    var ir=img.getBoundingClientRect();if(!ir.height)return;
+    [].forEach.call(body.querySelectorAll('.sp2-list li'),function(li){
+      var th=li.querySelector('.sp2-th'),ln=li.querySelector('.sp2-ln');
+      var lr=li.getBoundingClientRect(),tr=th.getBoundingClientRect();
+      var cy=tr.top+tr.height/2,f=Math.min(.999,Math.max(0,(cy-ir.top)/ir.height));
+      var dotX,dotY;
+      if(li.dataset.tx){dotX=ir.left+parseFloat(li.dataset.tx)*ir.width;dotY=Math.min(ir.top+.197*ir.height,Math.max(ir.top+.135*ir.height,cy));}
+      else{dotX=ir.left+E[Math.floor(f*50)]*ir.width-12;dotY=cy;}
+      var dx=tr.left-dotX,dy=cy-dotY,w=Math.max(12,Math.sqrt(dx*dx+dy*dy)),ang=Math.atan2(dy,dx)*180/Math.PI;
+      ln.style.left=(dotX-lr.left)+'px';ln.style.width=w+'px';ln.style.top=(dotY-lr.top-.75)+'px';ln.style.setProperty('--a',ang+'deg');
+    });
+  }
+  if(img.complete)place();img.addEventListener('load',place);
+  window.addEventListener('resize',place);window.addEventListener('load',place);
 })();
 </script>
 </body>
